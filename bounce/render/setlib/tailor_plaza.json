@@ -1,0 +1,10 @@
+{
+  "use": "old town square at sunset with timber houses and a big plain town hall wall (long shadows, storybook town)",
+  "look": "storybook",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-12, -8, 12, 12],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

@@ -89,6 +89,19 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     ambient=dict(color="#b48ad8", strength=0.55),
     sky=[(0.0, "#ffcf8a"), (0.05, "#ff9a62"), (0.2, "#e2607a"), (0.55, "#6a4aa8"), (1.0, "#2d2a6e")],
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
+LOOKS["storybook"] = dict(     # cinematic sunset: strong warm sun, long hard shadows, grain on plain surfaces
+    LOOKS["dusk"], contrast=0.1, bloom=0.5, texture=1.0,
+    haze=dict(color="#f0a07a", start=60.0, scale=200.0, max=0.65),
+    dof=((18.0, 0.0), (10.0, 1.0), (5.5, 3.0)),
+    sun=dict(energy=4.6, elev=30.0, az=-20.0, color="#ffb870", angle=1.0),
+    ambient=dict(color="#8a80d0", strength=0.5))
+LOOKS["cellar"] = dict(        # torch-lit stone cellar
+    exposure=0.25, sat=1.12, contrast=0.08, lift=(0.0, 0.0, 0.0), texture=0.8,
+    bloom=0.55, bloom_threshold=0.85, bloom_size=0.6, haze=None,
+    dof=((18.0, 0.0), (10.0, 1.0), (5.5, 3.0)),
+    sun=dict(energy=0.0, elev=40.0, az=40.0, color="#9fb4ff", angle=4.0, shadow=False),
+    ambient=dict(color="#6a5a9a", strength=0.6), lights=1.0,
+    sky=[(0.0, "#0f0b16"), (1.0, "#0f0b16")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
@@ -116,6 +129,34 @@ def look_for(set_name, override=None):
 
 
 # ------------------------------------------------------------------ basics
+
+def add_grain(amount=1.0):
+    """Noise colour + bump on every plain (untextured, non-emissive, rough >= 0.7) material: stone, not plastic."""
+    for m in bpy.data.materials:
+        t = m.node_tree if m.use_nodes else None
+        p = next((n for n in t.nodes if n.type == "BSDF_PRINCIPLED"), None) if t else None
+        if (not p or p.inputs["Base Color"].links or p.inputs["Normal"].links
+                or p.inputs["Emission Strength"].default_value > 0.5 or p.inputs["Roughness"].default_value < 0.7):
+            continue
+        c = list(p.inputs["Base Color"].default_value)
+        geo, noise = t.nodes.new("ShaderNodeNewGeometry"), t.nodes.new("ShaderNodeTexNoise")
+        noise.inputs["Scale"].default_value = 0.55
+        noise.inputs["Detail"].default_value = 9
+        noise.inputs["Roughness"].default_value = 0.68
+        t.links.new(geo.outputs["Position"], noise.inputs["Vector"])
+        ramp = t.nodes.new("ShaderNodeValToRGB")
+        lo, hi = ramp.color_ramp.elements
+        lo.position, hi.position = 0.36, 0.66
+        lo.color = [v * (1 - 0.5 * amount) for v in c[:3]] + [1]
+        hi.color = [min(1, v * (1 + 0.18 * amount)) for v in c[:3]] + [1]
+        t.links.new(noise.outputs["Fac"], ramp.inputs["Fac"])
+        t.links.new(ramp.outputs["Color"], p.inputs["Base Color"])
+        b = t.nodes.new("ShaderNodeBump")
+        b.inputs["Strength"].default_value = 0.6 * amount
+        b.inputs["Distance"].default_value = 0.6
+        t.links.new(noise.outputs["Fac"], b.inputs["Height"])
+        t.links.new(b.outputs["Normal"], p.inputs["Normal"])
+
 
 
 def hexcol(h, a=1.0):
@@ -1296,7 +1337,7 @@ def prop(p, fps=24):
         if p.get("kind") == "turkey" and p.get("path"):
             sc = p.get("scale", 1.0) * (p.get("size_mult", 1.0))
             MOVERS.append(dict(objs=_all_children(r), keys=[(k[0], k[1], k[2], k[4] if len(k) > 4 else z)
-                                                             for k in p["path"]], half=(1.6 * sc, 1.6 * sc, 1.9 * sc),
+                                                             for k in p["path"]], half=(0.01,) * 3 if str(p.get("style")).startswith("shade") else (1.6 * sc, 1.6 * sc, 1.9 * sc),
                                vis=p.get("vis")))
         if p.get("vis") and p.get("kind") != "turkey":   # timed visibility keys (turkeys: per-frame, see MOVERS)
             obs = _all_children(r)

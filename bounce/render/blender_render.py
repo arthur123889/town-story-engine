@@ -522,6 +522,13 @@ cam.data.dof.use_dof = use_dof
 if DOF > 0:
     cam.data.dof.aperture_fstop = DOF
 
+# ------------------------------------------------------------------ optional look extras
+for _n in LOOK.get("no_shadow", []):                  # characters that cast no shadow (story rule)
+    for ob in (rigs[_n]["collection"].objects if _n in rigs else []):
+        ob.visible_shadow = False
+if LOOK.get("texture"):                               # stone / plaster grain on every plain matte material
+    bsets.add_grain(float(LOOK["texture"]))
+
 # ------------------------------------------------------------------ keyframes (one per frame for everything)
 dof_log = []
 for i, fr in enumerate(frames):

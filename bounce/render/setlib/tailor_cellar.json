@@ -1,0 +1,10 @@
+{
+  "use": "torch-lit stone cellar with hundreds of stolen shadows pinned to the walls (villain's basement, dungeon)",
+  "look": "cellar",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-10, -6, 10, 8],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

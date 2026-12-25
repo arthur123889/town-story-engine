@@ -8,6 +8,7 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   queen       the Cootie Queen: crowned, angry face, purple-spotted, big wings; use scale 3.5-4.5
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
   tailor      the shadow tailor ("tailor[:reach|:sew][:red]"); use scale 1.8-2.4
+  shade       a loose shadow ("shade[:arms|:wave|:claw]"), flat on the ground; pitch 90 = on a wall
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
@@ -17,7 +18,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "tailor")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "tailor", "shade")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -278,6 +279,33 @@ def tailor(k, pose="down", red=False):
         piv.rotation_euler = tuple(math.radians(v) for v in rot)
 
 
+def shade(k, pose="stand", h=0.035, color="#140e26"):
+    """A loose shadow: a flat dark person lying on the ground, feet at the origin, head toward +y (5 studs long).
+    Pitch 90 stands it up against a wall. pose: stand | arms (raised) | wave | claw (the Tailor's: hat + needles)."""
+    def b(w, d, x, y, r=0):
+        k.box((w, d, h), (x, y, h / 2), color, rot=(0, 0, r), rough=0.65, bevel=0.0)
+    for sx in (-1, 1):
+        b(0.92, 2.0, sx * 0.5, 1.0)
+    b(1.95, 2.0, 0, 3.0)
+    b(1.2, 1.15, 0, 4.6)
+    if pose == "claw":
+        b(1.7, 0.18, 0, 5.2)
+        b(1.0, 0.8, 0, 5.6)
+        b(1.4, 0.18, 0, 6.05)
+        for sx in (-1, 1):
+            b(0.5, 2.3, sx * 1.75, 4.5, -sx * 40)
+            b(0.42, 2.2, sx * 2.75, 6.2, -sx * 12)
+            b(0.8, 0.6, sx * 2.98, 7.4)
+            for i in range(4):
+                f = i - 1.5
+                k.cyl(0.13, 1.9, (sx * 2.98 + f * 0.42, 8.5, h / 2), color, rot=(-90, 0, -f * 11), r2=0.01, sides=4,
+                      rough=0.65, bevel=0.0)
+        return
+    for sx in (-1, 1):
+        up = pose == "arms" or (pose == "wave" and sx > 0)
+        b(0.85, 2.0, sx * 1.6, 4.7 if up else 3.0, -sx * 22 if up else sx * 14)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -293,6 +321,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         queen(k)
     elif style == "dog":
         dog(k)
+    elif style == "shade":
+        shade(k, pose=arg or "stand")
     elif style == "tailor":
         opts = arg.split(":") if arg else []
         tailor(k, pose=next((o for o in opts if o in ("down", "reach", "sew")), "down"), red="red" in opts)
