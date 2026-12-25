@@ -123,6 +123,18 @@ python make_video.py final <nome>      # 1080x1920
 Na prévia, confira também os acentos nas legendas. Rode prévia e final em segundo plano. Sem placa de vídeo é bem mais
 lento: meça pelos primeiros quadros antes de prometer um tempo.
 
+## 6b. Música de fundo
+
+O usuário tem uma música suave preferida, para **alguns** vídeos: `bounce/clips/_musicas/suave.mp3`. Ela fica só no
+computador dele, fora do GitHub. Se o arquivo não existir, peça a ele.
+
+- **Use** em histórias calmas, de mistério, tristes ou bonitas. **Não use** em perseguição, susto forte ou comédia
+  acelerada. Na dúvida, use e avise. Diga sempre qual foi a escolha.
+- Copie para `bounce/clips/<nome>/audio/music.mp3`. Ela repete sozinha até o fim e abaixa quando o narrador fala.
+- Sempre bem baixinha: o volume padrão (21 dB abaixo da voz). Para mudar, use `--music-db` em
+  `bounce/tools/story_render.py` (número menor = mais alta).
+- Ao entregar, lembre que música de outra pessoa pode ter direitos autorais.
+
 ## 7. Entrega
 
 - Entregue `bounce/clips/<nome>/out.mp4`.
