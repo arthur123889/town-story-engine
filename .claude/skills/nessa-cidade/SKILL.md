@@ -1,0 +1,108 @@
+---
+name: nessa-cidade
+description: Cria vídeos verticais "Nessa cidade..." em português do Brasil, estilo Roblox, do começo ao fim (ideias, roteiro, personagens, cenas, narração em português, checagem e vídeo pronto para TikTok, Shorts e Reels). Use SEMPRE que o usuário digitar /nessa-cidade, disser "nessa cidade" ou "nesta cidade", ou pedir em português uma ideia, um roteiro ou um vídeo de cidade com regra maluca, mesmo que não diga "skill".
+---
+
+# Nessa cidade...
+
+Vídeos em que uma regra absurda manda numa cidade inteira. O usuário fala, você faz o trabalho todo.
+Responda em português simples, em frases curtas, sem mostrar JSON nem código, a não ser que ele peça.
+
+Esta skill é a versão em português de `town-story-scripts` + `make-town-video`. Ela traz só o que muda em português.
+Leia as duas (`.claude/skills/<nome>/SKILL.md`) antes do primeiro vídeo da sessão. Se algo divergir, vale esta.
+
+## 1. O que o usuário trouxe?
+
+| ele trouxe | faça |
+|---|---|
+| nada | proponha 3 ideias (seção 2) e deixe-o escolher |
+| uma ideia | escreva o roteiro (seção 3), mostre e espere o "sim" |
+| um roteiro pronto | use palavra por palavra; avise se alguma frase não puder ser mostrada |
+
+Se ele não disser a duração, faça de 30 a 45 segundos. Não pergunte várias coisas de uma vez.
+Se faltar `settings.json` ou algum programa, use a skill `setup` antes de gerar o vídeo.
+
+## 2. Ideias
+
+Para cada ideia, mostre: **a primeira frase**, **a primeira imagem**, **a brecha** e **a última frase**.
+
+A regra precisa ser:
+- **Visível:** dá para entender sem som (cair, voar, afundar, inchar, virar bicho, multidão correndo).
+- **Com consequência forte:** para sempre ou perigosa, em estilo desenho animado. Só passar vergonha é fraco.
+- **Injusta com o narrador:** ele começa perdendo.
+- **Com uma brecha:** um detalhe dito cedo, como curiosidade, que vence no final.
+
+Prefira situações que uma criança brasileira reconhece: chamada na escola, recreio, "na volta a gente compra",
+último pedaço de pizza, trabalho em grupo, chinelo da mãe, visita chegando com a casa bagunçada.
+Conteúdo para todas as idades: sem sangue, armas realistas ou tragédias reais. Crie histórias e nomes originais.
+
+## 3. Roteiro
+
+- Comece com **"Nessa cidade,"** + regra + consequência, em até 14 palavras.
+- Frases de 4 a 12 palavras. Cada frase vira uma ou duas imagens.
+- Português falado: "pra", "tá", "a gente". Nada de tradução literal do inglês.
+- Narrador em primeira pessoa. No máximo 4 personagens com nome curto (Léo, Bia, Caio, Nina).
+- Escreva números por extenso ("doze", não "12"): a voz lê melhor. Evite siglas e palavras em inglês.
+- Termine numa piada ou imagem que lembra o começo. Sem moral e sem "me segue".
+
+| vídeo | palavras (cerca de 3,2 por segundo) |
+|---|---|
+| 30 s | 95 |
+| 45 s | 145 |
+| 60 s | 190 |
+| 90 s | 290 |
+
+Ordem: regra → um a três exemplos engraçados → "eu" perdendo → a brecha → alguém querido em perigo → tentativa que dá
+errado → virada → a brecha vence → última frase. Até 45 s, use um exemplo só e pule a tentativa.
+
+Conte as palavras. Confira em `bounce/STORY_PIPELINE.md` se o programa consegue mostrar cada frase; reescreva a que
+não der. Salve em `scripts/<nome>.md`. Mostre só o título (ofereça 3, de 2 a 5 palavras) e o texto, e pergunte
+se pode fazer o vídeo.
+
+## 4. Montagem
+
+```
+python make_video.py new <nome> --text "<roteiro inteiro>"
+```
+
+`<nome>` em minúsculas, sem acento nem espaço. Depois preencha `bounce/clips/<nome>/plan.json` como a seção 3 da
+`make-town-video` ensina. Em português:
+
+- O `"text"` das cenas, juntos e na ordem, deve ter **exatamente** as palavras de `script.txt`.
+- `"at": "w3"` é a 4ª palavra **em português** daquela cena.
+- Nomes de cenário, ação, rosto e objeto continuam em inglês (`school_hall`, `fall`...).
+- Placas (`signs`) em português.
+- **A checagem de imagem do programa só conhece palavras em inglês.** Ela não avisa se faltar algo que a frase em
+  português cita. Revise você, frase por frase: cada objeto, lugar e ação citado está na cena?
+
+## 5. Narração em português
+
+**Não use `python make_video.py voice` aqui:** ele lê com sotaque americano e erra o tempo das legendas. Use:
+
+```
+python .claude/skills/nessa-cidade/scripts/voz_pt.py <nome> --target <segundos>
+```
+
+- Usa a voz Microsoft em português e, se ela falhar, a Kokoro (grátis, offline).
+- `--genero f` = voz feminina. `--provider edge|kokoro|elevenlabs` e `--voice <id>` escolhem a voz.
+- Grava `audio/vo.wav` e `timings.json`. O começo de cada frase é exato; o das palavras dentro dela é estimado.
+- `--target` só acelera, até 1,25x. Se passar muito da duração, corte o roteiro.
+- Mudou o roteiro? Atualize `script.txt` e `plan.json` e rode de novo.
+
+## 6. Checar, prévia e final
+
+```
+python make_video.py check <nome>      # corrija até dar 0 problemas
+python make_video.py preview <nome>    # e olhe os sheet_*.jpg você mesmo
+python make_video.py final <nome>      # 1080x1920
+```
+
+Na prévia, confira também os acentos nas legendas. Rode prévia e final em segundo plano. Sem placa de vídeo é bem mais
+lento: meça pelos primeiros quadros antes de prometer um tempo.
+
+## 7. Entrega
+
+- Entregue `bounce/clips/<nome>/out.mp4`.
+- Diga que você viu as imagens, mas não consegue ouvir: peça que ele escute a voz.
+- Mande junto uma legenda curta para o post e de 3 a 5 hashtags em português.
+- Pergunte se quer mudar algo ou fazer a parte 2.
