@@ -36,6 +36,27 @@ Prefira situações que uma criança brasileira reconhece: chamada na escola, re
 último pedaço de pizza, trabalho em grupo, chinelo da mãe, visita chegando com a casa bagunçada.
 Conteúdo para todas as idades: sem sangue, armas realistas ou tragédias reais. Crie histórias e nomes originais.
 
+## 2b. O jeito de história que o dono desta skill quer
+
+**Simples, mas bem feita, com um monstro único em cada vídeo.** Uma criança deve conseguir recontar a história em uma frase.
+
+- **Regra que se vê no corpo:** um detalhe que muda na pessoa (olhos, sombra, cabelo, voz) e que todos entendem sem som.
+- **Uma pessoa diferente dos outros:** alguém para quem a regra não funciona. É o mistério que segura até o fim.
+- **Alguém em quem todos confiam esconde algo.** Dê uma pista visual cedo; a virada vem perto de 75%.
+- **Poucos personagens e poucos lugares:** de 2 a 4 pessoas, de 2 a 4 cenários. Comece claro e termine no escuro.
+- **Um monstro inventado para esta história.** Ele precisa de:
+  1. uma forma que se reconhece só pela sombra;
+  2. um detalhe que brilha e muda de cor conforme o que ele sente;
+  3. um hábito que nasce da regra (o que ele come, coleciona ou imita);
+  4. um motivo, que o faz parecer mau antes da virada;
+  5. uma fraqueza mostrada cedo, como curiosidade.
+- Nunca repita monstro, regra ou virada de outro vídeo, nem copie os vídeos que o usuário mandar: use-os só como
+  referência de ritmo e visual.
+- Monstro novo é um modelo novo em `bounce/render/creatures.py`. Mostre uma imagem dele antes de montar as cenas.
+
+Visual: sol baixo ou tochas, sombra forte, texturas, câmera rente ao chão, muitos closes no rosto e um corte a cada
+1 segundo, mais ou menos.
+
 ## 3. Roteiro
 
 - Comece com **"Nessa cidade,"** + regra + consequência, em até 14 palavras.
@@ -86,6 +107,8 @@ python .claude/skills/nessa-cidade/scripts/voz_pt.py <nome> --target <segundos>
 - Usa a voz Microsoft em português e, se ela falhar, a Kokoro (grátis, offline).
 - `--genero f` = voz feminina. `--provider edge|kokoro|elevenlabs` e `--voice <id>` escolhem a voz.
 - Grava `audio/vo.wav` e `timings.json`. O começo de cada frase é exato; o das palavras dentro dela é estimado.
+- O Antônio (`--provider edge --genero m`) é a voz preferida: tom leve e igual em todas as frases, sem engrossar. Trecho calmo é
+  a mesma voz, só mais baixa. Personagem que fala ganha outra voz, nunca a do narrador com o tom alterado.
 - `--target` só acelera, até 1,25x. Se passar muito da duração, corte o roteiro.
 - Mudou o roteiro? Atualize `script.txt` e `plan.json` e rode de novo.
 
