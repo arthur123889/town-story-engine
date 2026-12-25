@@ -7,6 +7,7 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   cootie      the small cootie bug that spreads it (green, big eyes); scale 0.3-0.5 for swarms
   queen       the Cootie Queen: crowned, angry face, purple-spotted, big wings; use scale 3.5-4.5
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
+  tailor      the shadow tailor ("tailor[:reach|:sew][:red]"); use scale 1.8-2.4
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
@@ -16,7 +17,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "tailor")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -194,6 +195,89 @@ def gatekeeper(k, pose="down", red=False):
             piv.rotation_euler = (math.radians(6), math.radians(sx * 6), 0)
 
 
+def tailor(k, pose="down", red=False):
+    """The Tailor (O Costureiro): a tall, thin creature made of stolen shadows stitched together with glowing thread.
+    One button eye that glows (gold, or red when it hunts), one eye that is only a stitched X, a thread-spool hat and
+    long arms that end in needle fingers. About 9.5 tall at scale 1.
+    pose: "down" (arms hanging), "reach" (both arms forward), "sew" (one hand raised, the other low)."""
+    import random
+    import bpy
+    rng = random.Random(4)
+    ink = ("#1b1730", "#241d3f", "#2d2450", "#171326")
+    thread = "#ff3b30" if red else "#ffc53d"
+    steel, wood = "#d5dbe3", "#8a5a34"
+
+    def stitches(p0, p1, y, n, w=0.2):                   # a seam: a thin line crossed by short threads
+        (x0, z0), (x1, z1) = p0, p1
+        ang = math.degrees(math.atan2(z1 - z0, x1 - x0))
+        ln = math.hypot(x1 - x0, z1 - z0)
+        k.box((ln, 0.035, 0.035), ((x0 + x1) / 2, y, (z0 + z1) / 2), thread, rot=(0, -ang, 0), emit=2.6, bevel=0.0)
+        for i in range(n):
+            u = (i + 0.5) / n
+            k.box((0.045, 0.045, w), (x0 + (x1 - x0) * u, y + 0.01, z0 + (z1 - z0) * u), thread,
+                  rot=(0, -ang + 18, 0), emit=2.6, bevel=0.0)
+
+    for i in range(15):                                                                  # ragged cloak hem
+        a = 2 * math.pi * i / 15
+        h = rng.uniform(1.5, 2.7)
+        k.cyl(0.03, h, (math.cos(a) * 1.0, math.sin(a) * 0.72, 2.75 - h / 2), ink[i % 4],
+              rot=(math.sin(a) * 9, -math.cos(a) * 9, math.degrees(a)), r2=0.36, sides=4, rough=0.95, bevel=0.0)
+    for z, w, d, h, r in ((2.9, 2.1, 1.45, 1.1, 2), (3.75, 1.75, 1.25, 1.0, -3), (4.55, 1.5, 1.1, 0.95, 3),
+                          (5.35, 1.85, 1.15, 1.0, -2)):                                  # patched body
+        k.box((w, d, h), (0, 0, z), ink[int(z) % 4], rot=(0, r, r * 2), rough=0.95, bevel=0.12)
+    for x, z, c in ((-0.5, 3.0, "#4a2f6b"), (0.45, 3.9, "#33406e"), (-0.3, 5.3, "#5a2d4f")):   # odd patches
+        k.box((0.75, 0.08, 0.7), (x, 0.72 if z < 3.5 else 0.64, z), c, rot=(0, 9, 0), rough=0.95, bevel=0.03)
+    stitches((-0.95, 3.38), (0.95, 3.3), 0.76, 9)
+    stitches((-0.75, 4.2), (0.75, 4.28), 0.67, 7)
+    stitches((0.12, 4.35), (0.2, 5.75), 0.67, 7)
+    stitches((-0.85, 4.95), (0.8, 4.88), 0.66, 7)
+    k.cyl(0.24, 1.1, (0, 0.05, 6.2), ink[3], rot=(-8, 0, 0), rough=0.95)                  # neck
+    k.torus(0.42, 0.13, (0, 0.05, 5.95), "#7c2d3a", rough=0.9)                             # measuring-tape scarf
+    k.box((0.3, 0.06, 1.7), (0.42, 0.72, 5.15), "#f2d16b", rot=(4, 5, 0), rough=0.8, bevel=0.01)
+    for i in range(7):
+        k.box((0.16, 0.03, 0.03), (0.38 + i * 0.014, 0.77, 5.8 - i * 0.22), "#3b2b1a", bevel=0.0)
+    k.box((1.55, 1.2, 1.5), (0, 0.2, 7.25), ink[2], rot=(-6, 0, 4), rough=0.95, bevel=0.3)       # sack head
+    k.box((0.6, 0.08, 0.6), (-0.42, 0.8, 7.62), "#4a2f6b", rot=(-6, 0, -8), rough=0.95, bevel=0.03)
+    k.cyl(0.36, 0.14, (0.36, 0.86, 7.38), thread, rot=(84, 0, 0), rough=0.35, emit=3.2)            # button eye
+    k.torus(0.36, 0.055, (0.36, 0.93, 7.38), "#2a1a08", rot=(84, 0, 0), rough=0.4)
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            k.sphere(0.05, (0.36 + sx * 0.1, 0.95, 7.38 + sz * 0.1), "#1a0f05")
+    for r in (45, -45):                                                                   # the other eye: a stitched X
+        k.box((0.62, 0.05, 0.07), (-0.38, 0.87, 7.38), thread, rot=(-6, r, 0), emit=2.6, bevel=0.0)
+    stitches((-0.55, 6.8), (0.0, 6.7), 0.86, 4, 0.18)                                      # stitched smile
+    stitches((0.0, 6.7), (0.55, 6.85), 0.86, 4, 0.18)
+    k.cyl(0.85, 0.16, (0.05, 0.1, 8.1), wood, rot=(-6, 6, 0), rough=0.7)                    # hat: a spool of thread
+    k.cyl(0.52, 1.0, (0.1, 0.05, 8.65), "#b7791f", rot=(-6, 6, 0), rough=0.6)
+    for i in range(6):
+        k.torus(0.53, 0.05, (0.06 + i * 0.016, 0.11 - i * 0.017, 8.28 + i * 0.15), thread, rot=(-6, 6, 0), emit=0.9)
+    k.cyl(0.7, 0.16, (0.15, 0.0, 9.2), wood, rot=(-6, 6, 0), rough=0.7)
+    k.cyl(0.035, 2.3, (0.55, 0.2, 9.0), steel, rot=(0, 38, 0), r2=0.01, rough=0.2, bevel=0.0)    # needle in the hat
+    turn = {"down": ((6, 0, -10), (6, 0, 10)), "reach": ((82, 0, -8), (82, 0, 8)),
+            "sew": ((24, 0, -16), (28, -128, 0))}[pose]
+    for sx, rot, nm in ((-1, turn[0], "L"), (1, turn[1], "R")):                             # long arms on pivots
+        piv = bpy.data.objects.new("tl_arm_" + nm, None)
+        bpy.context.scene.collection.objects.link(piv)
+        piv.parent = k.root
+        piv.location = (sx * 1.0, 0.05, 5.6)
+        parts = [k.box((0.5, 0.55, 0.6), (0, 0, -0.05), ink[2], rough=0.95, bevel=0.12),
+                 k.cyl(0.17, 1.9, (0, 0, -1.0), ink[1], r2=0.24, sides=8, rough=0.95),
+                 k.sphere(0.24, (0, 0, -1.95), "#4a2f6b", rough=0.95),
+                 k.cyl(0.14, 1.9, (0, 0.08, -2.9), ink[0], r2=0.2, sides=8, rough=0.95),
+                 k.torus(0.2, 0.05, (0, 0, -1.6), thread, emit=2.0),
+                 k.torus(0.17, 0.05, (0, 0.08, -3.5), thread, emit=2.0),
+                 k.box((0.52, 0.3, 0.45), (0, 0.1, -3.95), ink[2], rough=0.95, bevel=0.1)]
+        for i in range(4):                                                                # needle fingers
+            fx = (i - 1.5) * 0.15
+            parts.append(k.cyl(0.012, 1.35 - abs(i - 1.4) * 0.18, (fx * 1.9, 0.14, -4.75), steel,
+                               rot=(0, -fx * 42, 0), r2=0.055, sides=8, rough=0.18, bevel=0.0))
+        for o in parts:
+            loc = o.location.copy()
+            o.parent = piv
+            o.location = loc
+        piv.rotation_euler = tuple(math.radians(v) for v in rot)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -209,6 +293,9 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         queen(k)
     elif style == "dog":
         dog(k)
+    elif style == "tailor":
+        opts = arg.split(":") if arg else []
+        tailor(k, pose=next((o for o in opts if o in ("down", "reach", "sew")), "down"), red="red" in opts)
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
