@@ -19,7 +19,7 @@ Leia as duas (`.claude/skills/<nome>/SKILL.md`) antes do primeiro vídeo da sess
 | uma ideia | escreva o roteiro (seção 3), mostre e espere o "sim" |
 | um roteiro pronto | use palavra por palavra; avise se alguma frase não puder ser mostrada |
 
-Se ele não disser a duração, faça de 30 a 45 segundos. Não pergunte várias coisas de uma vez.
+Se ele não disser a duração, faça de 62 a 70 segundos (nunca menos de 1 minuto). Não pergunte várias coisas de uma vez.
 Se faltar `settings.json` ou algum programa, use a skill `setup` antes de gerar o vídeo.
 
 ## 2. Ideias
