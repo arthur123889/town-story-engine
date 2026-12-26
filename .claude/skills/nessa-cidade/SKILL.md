@@ -19,7 +19,7 @@ Leia as duas (`.claude/skills/<nome>/SKILL.md`) antes do primeiro vídeo da sess
 | uma ideia | escreva o roteiro (seção 3), mostre e espere o "sim" |
 | um roteiro pronto | use palavra por palavra; avise se alguma frase não puder ser mostrada |
 
-Se ele não disser a duração, faça de 62 a 70 segundos (nunca menos de 1 minuto). Não pergunte várias coisas de uma vez.
+Se ele não disser a duração, faça cerca de 2 minutos (nunca menos). Não pergunte várias coisas de uma vez.
 Se faltar `settings.json` ou algum programa, use a skill `setup` antes de gerar o vídeo.
 
 ## 2. Ideias
@@ -59,7 +59,7 @@ Visual: sol baixo ou tochas, sombra forte, texturas, câmera rente ao chão, mui
 
 ## 3. Roteiro
 
-**Duração: todo vídeo tem pelo menos 1 minuto** (mire em 62 a 70 segundos, uns 210 a 235 palavras). É pedido do dono da
+**Duração: todo vídeo tem pelo menos 2 minutos** (mire em 120 a 130 segundos, uns 395 a 430 palavras). É pedido do dono da
 skill e vale mais que qualquer outra duração citada aqui. Confira a duração real da narração antes de montar as cenas.
 
 - Comece com **"Nessa cidade,"** + regra + consequência, em até 14 palavras.
@@ -112,7 +112,7 @@ python .claude/skills/nessa-cidade/scripts/voz_pt.py <nome> --target <segundos>
 - Grava `audio/vo.wav` e `timings.json`. O começo de cada frase é exato; o das palavras dentro dela é estimado.
 - **Voz preferida: Liam, do ElevenLabs** (id `TX3LPaxmHKxFdv7VOQHJ`, modelo `eleven_multilingual_v2`), com a chave do
   usuário salva nos segredos de rede do ambiente (host `api.elevenlabs.io`, cabeçalho `xi-api-key`); nunca peça a chave no
-  chat. O plano grátis tem poucos créditos por mês e cada vídeo de 1 minuto gasta uns 1.100. Sem chave ou sem créditos,
+  chat. O plano grátis tem poucos créditos por mês e cada vídeo de 2 minutos gasta uns 2.200. Sem chave ou sem créditos,
   use o Antônio (`--provider edge --genero m`), em tom leve e sem engrossar, e avise.
 - Trecho calmo é a mesma voz, só mais baixa. Personagem que fala ganha outra voz, nunca a do narrador alterada.
 - `--target` só acelera, até 1,25x. Se passar muito da duração, corte o roteiro.
