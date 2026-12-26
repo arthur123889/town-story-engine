@@ -1,0 +1,15 @@
+{
+  "use": "stone bridge over a canal at night with lanterns",
+  "look": "moonlit",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -42,
+    -3,
+    42,
+    5
+  ],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

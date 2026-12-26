@@ -1,0 +1,15 @@
+{
+  "use": "walkway along tiled rooftops under a huge moon",
+  "look": "moonlit",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -45,
+    -2,
+    45,
+    3
+  ],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

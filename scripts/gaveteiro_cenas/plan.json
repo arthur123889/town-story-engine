@@ -1,0 +1,8399 @@
+{
+ "cast": {
+  "teo": "kai",
+  "bento": "remy",
+  "mae": "mom",
+  "celeste": "zoe",
+  "padeiro": "lunchlady",
+  "vizinho": "principal",
+  "dex": "dex"
+ },
+ "beats": [
+  {
+   "text": "Nessa cidade, ninguém usa dinheiro.",
+   "set": "memory_shop",
+   "place": {
+    "teo": [
+     4.4,
+     1.4,
+     20
+    ],
+    "celeste": [
+     0,
+     -5.6,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": 0.1,
+     "turn": 0,
+     "nod": -22
+    },
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": "w3",
+     "turn": 35,
+     "nod": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "on": [
+      "teo",
+      "celeste"
+     ],
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m",
+     "at": [
+      4.4,
+      1.9,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 5.0,
+     "hover": 0.12,
+     "z_keys": [
+      [
+       0,
+       3.6
+      ],
+      [
+       0.7,
+       6.4
+      ]
+     ]
+    }
+   ],
+   "frames": [],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "A gente paga tudo com lembranças.",
+   "set": "memory_shop",
+   "place": {
+    "teo": [
+     5.2,
+     1.2,
+     30
+    ],
+    "celeste": [
+     0,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "celeste",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "celeste"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "celeste",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m",
+     "at": [
+      4.4,
+      1.4,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 5.6,
+     "hover": 0.12,
+     "walk": [
+      [
+       0,
+       0,
+       -3.2
+      ]
+     ],
+     "speed": 4.2
+    }
+   ],
+   "frames": [],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Um pão custa uma terça-feira.",
+   "set": "drawer_street",
+   "place": {
+    "padeiro": [
+     -1.2,
+     -3.6,
+     0
+    ],
+    "teo": [
+     3.4,
+     2.2,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "padeiro",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "happy",
+     "keep": true
+    },
+    {
+     "who": "padeiro",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "padeiro",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "on": [
+      "padeiro",
+      "teo"
+     ],
+     "at": "w2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [
+    {
+     "text": "TERÇA-FEIRA",
+     "pos": [
+      -0.6,
+      -0.9,
+      6.4
+     ],
+     "size": 0.62,
+     "show": "w3",
+     "color": "#ffc53d"
+    }
+   ],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "size": [
+      8,
+      2.4,
+      2.6
+     ],
+     "color": "#9c623a",
+     "name": "barraca"
+    },
+    {
+     "pos": [
+      0,
+      -1.2,
+      2.6
+     ],
+     "size": [
+      8.6,
+      3,
+      0.25
+     ],
+     "color": "#f1e4c8"
+    },
+    {
+     "pos": [
+      -3.0,
+      -1.2,
+      2.85
+     ],
+     "size": [
+      1.25,
+      0.75,
+      0.6
+     ],
+     "color": "#d98f3a"
+    },
+    {
+     "pos": [
+      -1.5,
+      -0.5,
+      2.85
+     ],
+     "size": [
+      1.25,
+      0.75,
+      0.6
+     ],
+     "color": "#c47a2c"
+    },
+    {
+     "pos": [
+      0.0,
+      -1.2,
+      2.85
+     ],
+     "size": [
+      1.25,
+      0.75,
+      0.6
+     ],
+     "color": "#d98f3a"
+    },
+    {
+     "pos": [
+      1.5,
+      -0.5,
+      2.85
+     ],
+     "size": [
+      1.25,
+      0.75,
+      0.6
+     ],
+     "color": "#c47a2c"
+    },
+    {
+     "pos": [
+      3.0,
+      -1.2,
+      2.85
+     ],
+     "size": [
+      1.25,
+      0.75,
+      0.6
+     ],
+     "color": "#d98f3a"
+    },
+    {
+     "pos": [
+      -4.1,
+      -2.4,
+      0
+     ],
+     "size": [
+      0.3,
+      0.3,
+      8
+     ],
+     "color": "#6b3f24"
+    },
+    {
+     "pos": [
+      4.1,
+      -2.4,
+      0
+     ],
+     "size": [
+      0.3,
+      0.3,
+      8
+     ],
+     "color": "#6b3f24"
+    },
+    {
+     "pos": [
+      -3.6,
+      -1.6,
+      8
+     ],
+     "size": [
+      1.2,
+      3.4,
+      0.3
+     ],
+     "color": "#c9503f"
+    },
+    {
+     "pos": [
+      -2.4000000000000004,
+      -1.6,
+      8
+     ],
+     "size": [
+      1.2,
+      3.4,
+      0.3
+     ],
+     "color": "#f1e4c8"
+    },
+    {
+     "pos": [
+      -1.2000000000000002,
+      -1.6,
+      8
+     ],
+     "size": [
+      1.2,
+      3.4,
+      0.3
+     ],
+     "color": "#c9503f"
+    },
+    {
+     "pos": [
+      -4.440892098500626e-16,
+      -1.6,
+      8
+     ],
+     "size": [
+      1.2,
+      3.4,
+      0.3
+     ],
+     "color": "#f1e4c8"
+    },
+    {
+     "pos": [
+      1.1999999999999997,
+      -1.6,
+      8
+     ],
+     "size": [
+      1.2,
+      3.4,
+      0.3
+     ],
+     "color": "#c9503f"
+    },
+    {
+     "pos": [
+      2.4,
+      -1.6,
+      8
+     ],
+     "size": [
+      1.2,
+      3.4,
+      0.3
+     ],
+     "color": "#f1e4c8"
+    },
+    {
+     "pos": [
+      3.599999999999999,
+      -1.6,
+      8
+     ],
+     "size": [
+      1.2,
+      3.4,
+      0.3
+     ],
+     "color": "#c9503f"
+    }
+   ],
+   "look": {
+    "exposure": 0.05,
+    "contrast": 0.1,
+    "texture": 1.0,
+    "haze": {
+     "color": "#ffd9a8",
+     "start": 60.0,
+     "scale": 200.0,
+     "max": 0.6
+    },
+    "sun": {
+     "energy": 4.4,
+     "elev": 36.0,
+     "az": -28.0,
+     "color": "#ffd7a0",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#a8b4ec",
+     "strength": 0.7
+    },
+    "sky": [
+     [
+      0.0,
+      "#ffe3b0"
+     ],
+     [
+      0.12,
+      "#a9d8f0"
+     ],
+     [
+      0.5,
+      "#5aa9e8"
+     ],
+     [
+      1.0,
+      "#2f6fc4"
+     ]
+    ],
+    "clouds": [
+     [
+      0.5,
+      "#ffe9d0"
+     ],
+     [
+      0.75,
+      "#ffffff"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Uma bicicleta custa um aniversário inteiro.",
+   "set": "drawer_street",
+   "place": {
+    "dex": [
+     2.4,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dex",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "dex",
+      "prop:bici"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "on": "dex",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m",
+     "at": [
+      2.4,
+      2.6,
+      0
+     ],
+     "style": "memo:#ff9ecb",
+     "z": 5.4,
+     "hover": 0.12,
+     "show": "w3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "bici",
+     "pos": [
+      -1.4,
+      1.5,
+      0
+     ],
+     "size": [
+      4.6,
+      1,
+      3
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANIVERSÁRIO",
+     "pos": [
+      2.2,
+      1,
+      7.4
+     ],
+     "size": 0.5,
+     "show": "w4",
+     "color": "#ff9ecb"
+    }
+   ],
+   "sfx": [],
+   "props": [
+    {
+     "prop": "bike",
+     "pos": [
+      -1.4,
+      1.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "look": {
+    "exposure": 0.05,
+    "contrast": 0.1,
+    "texture": 1.0,
+    "haze": {
+     "color": "#ffd9a8",
+     "start": 60.0,
+     "scale": 200.0,
+     "max": 0.6
+    },
+    "sun": {
+     "energy": 4.4,
+     "elev": 36.0,
+     "az": -28.0,
+     "color": "#ffd7a0",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#a8b4ec",
+     "strength": 0.7
+    },
+    "sky": [
+     [
+      0.0,
+      "#ffe3b0"
+     ],
+     [
+      0.12,
+      "#a9d8f0"
+     ],
+     [
+      0.5,
+      "#5aa9e8"
+     ],
+     [
+      1.0,
+      "#2f6fc4"
+     ]
+    ],
+    "clouds": [
+     [
+      0.5,
+      "#ffe9d0"
+     ],
+     [
+      0.75,
+      "#ffffff"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Você entrega, e esquece pra sempre.",
+   "set": "drawer_street",
+   "place": {
+    "dex": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": -20
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w3",
+     "face": "blank"
+    },
+    {
+     "who": "dex",
+     "do": "look",
+     "at": "w3",
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug",
+     "face": "blank",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dex",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "on": "dex",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m",
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "style": "memo:#ff9ecb",
+     "z": 5.0,
+     "hover": 0.12,
+     "z_keys": [
+      [
+       0,
+       5.0
+      ],
+      [
+       "w3",
+       10
+      ]
+     ],
+     "hide": "w4"
+    }
+   ],
+   "frames": [],
+   "signs": [],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.5
+    ]
+   ],
+   "props": [],
+   "look": {
+    "exposure": 0.05,
+    "contrast": 0.1,
+    "texture": 1.0,
+    "haze": {
+     "color": "#ffd9a8",
+     "start": 60.0,
+     "scale": 200.0,
+     "max": 0.6
+    },
+    "sun": {
+     "energy": 4.4,
+     "elev": 36.0,
+     "az": -28.0,
+     "color": "#ffd7a0",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#a8b4ec",
+     "strength": 0.7
+    },
+    "sky": [
+     [
+      0.0,
+      "#ffe3b0"
+     ],
+     [
+      0.12,
+      "#a9d8f0"
+     ],
+     [
+      0.5,
+      "#5aa9e8"
+     ],
+     [
+      1.0,
+      "#2f6fc4"
+     ]
+    ],
+    "clouds": [
+     [
+      0.5,
+      "#ffe9d0"
+     ],
+     [
+      0.75,
+      "#ffffff"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "O padeiro já tem tanta terça-feira guardada que nem sabe o que fazer com elas.",
+   "set": "drawer_street",
+   "place": {
+    "padeiro": [
+     0,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "padeiro",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "padeiro",
+     "do": "look",
+     "at": "w3",
+     "turn": 30,
+     "nod": -14
+    },
+    {
+     "who": "padeiro",
+     "do": "look",
+     "at": "w6",
+     "turn": -30,
+     "nod": -14
+    },
+    {
+     "who": "padeiro",
+     "do": "face",
+     "at": "w6",
+     "face": "dizzy"
+    },
+    {
+     "who": "padeiro",
+     "do": "look",
+     "at": "w8",
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "padeiro",
+     "do": "pose",
+     "at": "w9",
+     "pose": "shrug",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "padeiro",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "on": "prop:tudo",
+     "at": "w4",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "padeiro",
+     "at": "w9",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m0",
+     "at": [
+      -5.0,
+      -0.6,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 0.3,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.0,
+       0.05
+      ],
+      [
+       0.3,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "m1",
+     "at": [
+      -2.9,
+      -1.5,
+      0
+     ],
+     "style": "memo:#ffb347",
+     "z": 7.2,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.12,
+       0.05
+      ],
+      [
+       0.42,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "m2",
+     "at": [
+      -1.6,
+      -2.4,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 4.9,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.24,
+       0.05
+      ],
+      [
+       0.54,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "at": [
+      0.49999999999999967,
+      -0.6,
+      0
+     ],
+     "style": "memo:#ffb347",
+     "z": 2.4,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.36,
+       0.05
+      ],
+      [
+       0.6599999999999999,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "m4",
+     "at": [
+      1.7999999999999998,
+      -1.5,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 0.3,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.48,
+       0.05
+      ],
+      [
+       0.78,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "m5",
+     "at": [
+      3.9,
+      -2.4,
+      0
+     ],
+     "style": "memo:#ffb347",
+     "z": 7.2,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.6,
+       0.05
+      ],
+      [
+       0.8999999999999999,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "m6",
+     "at": [
+      5.199999999999999,
+      -0.6,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 4.9,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.72,
+       0.05
+      ],
+      [
+       1.02,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "n0",
+     "at": [
+      -4.2,
+      -2.6,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 6.2,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.5,
+       0.05
+      ],
+      [
+       0.8,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "at": [
+      -2.5,
+      -2.6,
+      0
+     ],
+     "style": "memo:#ffb347",
+     "z": 8.4,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.62,
+       0.05
+      ],
+      [
+       0.92,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "at": [
+      -0.8000000000000003,
+      -2.6,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 1.2,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.74,
+       0.05
+      ],
+      [
+       1.04,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "at": [
+      0.8999999999999995,
+      -2.6,
+      0
+     ],
+     "style": "memo:#ffb347",
+     "z": 6.2,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.86,
+       0.05
+      ],
+      [
+       1.1600000000000001,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "at": [
+      2.5999999999999996,
+      -2.6,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 8.4,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       0.98,
+       0.05
+      ],
+      [
+       1.28,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "at": [
+      4.3,
+      -2.6,
+      0
+     ],
+     "style": "memo:#ffb347",
+     "z": 1.2,
+     "hover": 0.12,
+     "scale": 1.25,
+     "scale_keys": [
+      [
+       1.1,
+       0.05
+      ],
+      [
+       1.4,
+       1
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "tudo",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.5,
+      3,
+      9
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "ui_pop",
+     0.3,
+     0.5
+    ],
+    [
+     "ui_pop",
+     0.9,
+     0.5
+    ]
+   ],
+   "props": [],
+   "look": {
+    "exposure": 0.05,
+    "contrast": 0.1,
+    "texture": 1.0,
+    "haze": {
+     "color": "#ffd9a8",
+     "start": 60.0,
+     "scale": 200.0,
+     "max": 0.6
+    },
+    "sun": {
+     "energy": 4.4,
+     "elev": 36.0,
+     "az": -28.0,
+     "color": "#ffd7a0",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#a8b4ec",
+     "strength": 0.7
+    },
+    "sky": [
+     [
+      0.0,
+      "#ffe3b0"
+     ],
+     [
+      0.12,
+      "#a9d8f0"
+     ],
+     [
+      0.5,
+      "#5aa9e8"
+     ],
+     [
+      1.0,
+      "#2f6fc4"
+     ]
+    ],
+    "clouds": [
+     [
+      0.5,
+      "#ffe9d0"
+     ],
+     [
+      0.75,
+      "#ffffff"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Meu vizinho comprou uma mansão.",
+   "set": "drawer_street",
+   "place": {
+    "vizinho": [
+     12.2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vizinho",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "vizinho",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "vizinho",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "on": [
+      "vizinho",
+      "prop:casa"
+     ],
+     "at": "w2",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [
+    {
+     "name": "casa",
+     "pos": [
+      12.2,
+      -4,
+      0
+     ],
+     "size": [
+      9,
+      1,
+      11
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "VENDIDA",
+     "pos": [
+      12.2,
+      -3.5,
+      8.6
+     ],
+     "size": 0.8,
+     "show": "w2",
+     "color": "#ff5a4a",
+     "sfx": "thud"
+    }
+   ],
+   "sfx": [],
+   "props": [],
+   "look": {
+    "exposure": 0.05,
+    "contrast": 0.1,
+    "texture": 1.0,
+    "haze": {
+     "color": "#ffd9a8",
+     "start": 60.0,
+     "scale": 200.0,
+     "max": 0.6
+    },
+    "sun": {
+     "energy": 4.4,
+     "elev": 36.0,
+     "az": -28.0,
+     "color": "#ffd7a0",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#a8b4ec",
+     "strength": 0.7
+    },
+    "sky": [
+     [
+      0.0,
+      "#ffe3b0"
+     ],
+     [
+      0.12,
+      "#a9d8f0"
+     ],
+     [
+      0.5,
+      "#5aa9e8"
+     ],
+     [
+      1.0,
+      "#2f6fc4"
+     ]
+    ],
+    "clouds": [
+     [
+      0.5,
+      "#ffe9d0"
+     ],
+     [
+      0.75,
+      "#ffffff"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "No outro dia, não sabia nem o próprio nome.",
+   "set": "drawer_street",
+   "place": {
+    "vizinho": [
+     12.2,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vizinho",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "vizinho",
+     "do": "look",
+     "at": 0.2,
+     "turn": 35,
+     "nod": 0
+    },
+    {
+     "who": "vizinho",
+     "do": "look",
+     "at": "w3",
+     "turn": -35,
+     "nod": 0
+    },
+    {
+     "who": "vizinho",
+     "do": "look",
+     "at": "w5",
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "vizinho",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "vizinho",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "on": "vizinho",
+     "at": "w4",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      12.2,
+      1.6,
+      7.0
+     ],
+     "size": 1.1,
+     "show": "w5",
+     "color": "#8fe3ff"
+    }
+   ],
+   "sfx": [],
+   "props": [],
+   "look": {
+    "exposure": 0.05,
+    "contrast": 0.1,
+    "texture": 1.0,
+    "haze": {
+     "color": "#ffd9a8",
+     "start": 60.0,
+     "scale": 200.0,
+     "max": 0.6
+    },
+    "sun": {
+     "energy": 4.4,
+     "elev": 36.0,
+     "az": -28.0,
+     "color": "#ffd7a0",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#a8b4ec",
+     "strength": 0.7
+    },
+    "sky": [
+     [
+      0.0,
+      "#ffe3b0"
+     ],
+     [
+      0.12,
+      "#a9d8f0"
+     ],
+     [
+      0.5,
+      "#5aa9e8"
+     ],
+     [
+      1.0,
+      "#2f6fc4"
+     ]
+    ],
+    "clouds": [
+     [
+      0.5,
+      "#ffe9d0"
+     ],
+     [
+      0.75,
+      "#ffffff"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "E toda noite vem o Gaveteiro.",
+   "set": "drawer_street",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:rua",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:g",
+     "at": "w3",
+     "size": "medium",
+     "height": "ground",
+     "az": -14,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      12.5,
+      -1.5,
+      60
+     ],
+     "style": "drawers",
+     "scale": 1.0,
+     "walk": [
+      [
+       0,
+       2,
+       0
+      ]
+     ],
+     "speed": 5.6
+    }
+   ],
+   "frames": [
+    {
+     "name": "rua",
+     "pos": [
+      4,
+      -2,
+      0
+     ],
+     "size": [
+      12,
+      2,
+      14
+     ]
+    },
+    {
+     "name": "g",
+     "pos": [
+      3.4,
+      0,
+      0
+     ],
+     "size": [
+      5,
+      3,
+      9.6
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "thud",
+     0.2,
+     0.6
+    ],
+    [
+     "thud",
+     0.8,
+     0.6
+    ],
+    [
+     "thud",
+     1.3,
+     0.7
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Um bicho enorme, feito de gavetas, com um abajur no lugar da cabeça.",
+   "set": "drawer_street",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:g",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": -12,
+     "world_az": true,
+     "amount": 0.35
+    },
+    {
+     "on": "prop:gav",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "on": "prop:cab",
+     "at": "w6",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0,
+     "hide": "w3"
+    },
+    {
+     "id": "h",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "style": "drawers:slam",
+     "scale": 1.0,
+     "show": "w3",
+     "hide": "w6"
+    },
+    {
+     "id": "i",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0,
+     "show": "w6"
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      5,
+      3,
+      9.6
+     ]
+    },
+    {
+     "name": "gav",
+     "pos": [
+      0,
+      1,
+      2.2
+     ],
+     "size": [
+      4.2,
+      2,
+      4.4
+     ]
+    },
+    {
+     "name": "cab",
+     "pos": [
+      0,
+      0,
+      6.6
+     ],
+     "size": [
+      3.6,
+      3,
+      3.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "metal",
+     "w3",
+     0.35
+    ],
+    [
+     "metal",
+     "w4",
+     0.35
+    ],
+    [
+     "ding",
+     "w7",
+     0.4
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "A dona Celeste, da loja, avisava:",
+   "set": "memory_shop",
+   "place": {
+    "celeste": [
+     0,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "celeste",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:loja",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "celeste",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [
+    {
+     "name": "loja",
+     "pos": [
+      0,
+      -5,
+      1
+     ],
+     "size": [
+      9,
+      3,
+      11
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "se ele te pegar, rouba tudo que você lembra!",
+   "set": "memory_shop",
+   "place": {
+    "celeste": [
+     0,
+     -5.6,
+     0
+    ],
+    "teo": [
+     4,
+     3,
+     0
+    ],
+    "dex": [
+     -0.6,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head",
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w5+0.1",
+     "pose": "cover",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "celeste",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "on": [
+      "teo",
+      "dex"
+     ],
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Todo mundo trancava a porta.",
+   "set": "memory_home",
+   "place": {
+    "mae": [
+     -7.4,
+     -9.6,
+     30
+    ],
+    "teo": [
+     -3.4,
+     2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "cover",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "mae",
+      "prop:porta"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "teo",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [
+    [
+     "thud",
+     0.15,
+     0.8
+    ],
+    [
+     "door_close",
+     0.1,
+     0.7
+    ]
+   ],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    },
+    {
+     "pos": [
+      -8.5,
+      -11.5,
+      5.6
+     ],
+     "size": [
+      6,
+      0.4,
+      0.7
+     ],
+     "color": "#6b4430"
+    }
+   ]
+  },
+  {
+   "text": "Só que ele sempre parava na minha.",
+   "set": "drawer_street",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:rua",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:g",
+     "at": "w4",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      12,
+      -2,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0,
+     "walk": [
+      [
+       0,
+       3.4,
+       -2.6
+      ]
+     ],
+     "speed": 7.2,
+     "hide": "w4"
+    },
+    {
+     "id": "h",
+     "at": [
+      2.6,
+      -2.6,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0,
+     "show": "w4"
+    }
+   ],
+   "frames": [
+    {
+     "name": "rua",
+     "pos": [
+      4,
+      -4,
+      0
+     ],
+     "size": [
+      11,
+      2,
+      13
+     ]
+    },
+    {
+     "name": "g",
+     "pos": [
+      2.6,
+      -2.6,
+      0
+     ],
+     "size": [
+      5,
+      3,
+      9.6
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.6
+    ],
+    [
+     "thud",
+     0.9,
+     0.6
+    ],
+    [
+     "thud",
+     "w4",
+     0.8
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Ele não batia.",
+   "set": "drawer_street",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:cab",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "h",
+     "at": [
+      2.6,
+      -2.6,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "cab",
+     "pos": [
+      2.6,
+      -2.6,
+      5.4
+     ],
+     "size": [
+      4,
+      3,
+      4.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Só assobiava",
+   "set": "drawer_street",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:g",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "h",
+     "at": [
+      2.6,
+      -2.6,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0
+    },
+    {
+     "id": "a",
+     "at": [
+      3.8,
+      -1,
+      0
+     ],
+     "style": "note",
+     "z": 8.2,
+     "show": 0.1,
+     "z_keys": [
+      [
+       0.1,
+       8.2
+      ],
+      [
+       1.4000000000000001,
+       10.6
+      ]
+     ],
+     "walk": [
+      [
+       0.1,
+       5.0,
+       -0.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    },
+    {
+     "id": "b",
+     "at": [
+      1.4,
+      -1,
+      0
+     ],
+     "style": "note",
+     "z": 8.4,
+     "show": 0.5,
+     "z_keys": [
+      [
+       0.5,
+       8.4
+      ],
+      [
+       1.8,
+       10.8
+      ]
+     ],
+     "walk": [
+      [
+       0.5,
+       0.3999999999999999,
+       -0.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      2.6,
+      -2.6,
+      3
+     ],
+     "size": [
+      5,
+      3,
+      7.5
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "uma musiquinha.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": 0.3,
+     "turn": 40,
+     "nod": 0
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 1.2,
+     "face": "blushing"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": 1.6,
+     "turn": 0,
+     "nod": -8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "prop:jan"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "teo",
+     "at": 1.4,
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a",
+     "at": [
+      2.6,
+      -6,
+      0
+     ],
+     "style": "note",
+     "z": 7.2,
+     "show": 0.3,
+     "z_keys": [
+      [
+       0.3,
+       7.2
+      ],
+      [
+       1.6,
+       8.8
+      ]
+     ],
+     "walk": [
+      [
+       0.3,
+       0.6000000000000001,
+       -5.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    },
+    {
+     "id": "b",
+     "at": [
+      3.4,
+      -5,
+      0
+     ],
+     "style": "note",
+     "z": 6.6,
+     "show": 0.75,
+     "z_keys": [
+      [
+       0.75,
+       6.6
+      ],
+      [
+       2.05,
+       8.2
+      ]
+     ],
+     "walk": [
+      [
+       0.75,
+       1.4,
+       -4.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    },
+    {
+     "id": "c",
+     "at": [
+      2.2,
+      -4,
+      0
+     ],
+     "style": "note",
+     "z": 6.8,
+     "show": 1.3,
+     "z_keys": [
+      [
+       1.3,
+       6.8
+      ],
+      [
+       2.6,
+       8.4
+      ]
+     ],
+     "walk": [
+      [
+       1.3,
+       0.8000000000000003,
+       -3.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "jan",
+     "pos": [
+      0,
+      -11,
+      5
+     ],
+     "size": [
+      5,
+      1,
+      5
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "E o mais estranho:",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "think",
+     "face": "sus",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "eu sabia o resto da música.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": "w2",
+     "turn": 14,
+     "nod": -8
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a",
+     "at": [
+      1.6,
+      2,
+      0
+     ],
+     "style": "note",
+     "z": 5.0,
+     "show": 0.3,
+     "z_keys": [
+      [
+       0.3,
+       5.0
+      ],
+      [
+       1.6,
+       6.6
+      ]
+     ],
+     "walk": [
+      [
+       0.3,
+       2.4000000000000004,
+       2.1
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 0.7
+    },
+    {
+     "id": "b",
+     "at": [
+      -1.5,
+      2,
+      0
+     ],
+     "style": "note",
+     "z": 5.2,
+     "show": 0.8,
+     "z_keys": [
+      [
+       0.8,
+       5.2
+      ],
+      [
+       2.1,
+       6.800000000000001
+      ]
+     ],
+     "walk": [
+      [
+       0.8,
+       -2.2,
+       2.1
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 0.7
+    }
+   ],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Um dia, achei uma foto embaixo da cama.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     4.4,
+     -2.5,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 24
+    },
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "prop:cama"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:foto",
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "f",
+     "at": [
+      8.6,
+      0.4,
+      12
+     ],
+     "style": "photo:gone",
+     "scale": 0.3,
+     "still": true,
+     "z": 0.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "cama",
+     "pos": [
+      9.6,
+      -5,
+      0
+     ],
+     "size": [
+      6,
+      6,
+      3.2
+     ]
+    },
+    {
+     "name": "foto",
+     "pos": [
+      8.6,
+      0.4,
+      0
+     ],
+     "size": [
+      2.2,
+      1,
+      2.2
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.5
+    ]
+   ],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Era eu, do lado de um buraco branco.",
+   "set": "memory_home",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:f",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 5,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "on": "prop:buraco",
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": -6,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "fgone",
+     "at": [
+      0,
+      2,
+      0
+     ],
+     "style": "photo:gone",
+     "still": true,
+     "z": 2.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      2,
+      2.2
+     ],
+     "size": [
+      5,
+      0.5,
+      5.6
+     ]
+    },
+    {
+     "name": "buraco",
+     "pos": [
+      -0.9,
+      2,
+      3.8
+     ],
+     "size": [
+      2.8,
+      0.5,
+      3.2
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "riser",
+     "w3",
+     0.35
+    ]
+   ],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Alguém tinha sumido da foto.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 14
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": "w3",
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Atrás tava escrito: Téo e... e o resto apagou.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     -8,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "shrug",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:f",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -5,
+     "world_az": true
+    },
+    {
+     "on": "teo",
+     "at": "w6",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "fback",
+     "at": [
+      0,
+      2,
+      0
+     ],
+     "style": "photo:back",
+     "still": true,
+     "z": 2.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      2,
+      2.2
+     ],
+     "size": [
+      5,
+      0.5,
+      5.6
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Mostrei pra minha mãe.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     2.6,
+     1.6,
+     40
+    ],
+    "mae": [
+     -2.2,
+     1.6,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "mae",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 14
+    },
+    {
+     "who": "mae",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "mae"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "f",
+     "at": [
+      0.6,
+      2.2,
+      20
+     ],
+     "style": "photo:gone",
+     "scale": 0.27,
+     "still": true,
+     "z": 2.7
+    }
+   ],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Ela começou a chorar, e não sabia por quê.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     2.8,
+     1.6,
+     45
+    ],
+    "mae": [
+     -1.8,
+     1.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "mae",
+     "do": "face",
+     "at": "w2",
+     "face": "sob"
+    },
+    {
+     "who": "mae",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w5",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mae",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "on": [
+      "teo",
+      "mae"
+     ],
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Aí eu olhei pra mesa.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     1.6,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": "w2",
+     "turn": 42,
+     "nod": 0
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Três pratos.",
+   "set": "memory_home",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:mesa",
+     "at": 0,
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [
+    {
+     "name": "mesa",
+     "pos": [
+      -3,
+      -4,
+      -0.8
+     ],
+     "size": [
+      9,
+      3,
+      8.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "plate",
+     0.1,
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Sempre teve três pratos.",
+   "set": "memory_home",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:mesa",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [
+    {
+     "name": "mesa",
+     "pos": [
+      -0.2,
+      -6,
+      1.6
+     ],
+     "size": [
+      3.6,
+      3,
+      3.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Mas a gente é só dois.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     -6.7,
+     -6.7,
+     0
+    ],
+    "mae": [
+     -3,
+     -6.7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mae",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": "w3",
+     "turn": -35,
+     "nod": 0
+    },
+    {
+     "who": "mae",
+     "do": "look",
+     "at": "w3",
+     "turn": -35,
+     "nod": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "mae",
+      "prop:vazio"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [
+    {
+     "name": "vazio",
+     "pos": [
+      -0.2,
+      -6.5,
+      1
+     ],
+     "size": [
+      2,
+      2,
+      4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Naquela noite, ele assobiou de novo.",
+   "set": "drawer_street",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:rua",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:g",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "h",
+     "at": [
+      2.6,
+      -2.6,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0
+    },
+    {
+     "id": "a",
+     "at": [
+      3.8,
+      -1,
+      0
+     ],
+     "style": "note",
+     "z": 8.2,
+     "show": 1.0,
+     "z_keys": [
+      [
+       1.0,
+       8.2
+      ],
+      [
+       2.3,
+       10.6
+      ]
+     ],
+     "walk": [
+      [
+       1.0,
+       5.0,
+       -0.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    },
+    {
+     "id": "b",
+     "at": [
+      1.4,
+      -1,
+      0
+     ],
+     "style": "note",
+     "z": 8.4,
+     "show": 1.5,
+     "z_keys": [
+      [
+       1.5,
+       8.4
+      ],
+      [
+       2.8,
+       10.8
+      ]
+     ],
+     "walk": [
+      [
+       1.5,
+       0.3999999999999999,
+       -0.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    },
+    {
+     "id": "c",
+     "at": [
+      3.4,
+      -1,
+      0
+     ],
+     "style": "note",
+     "z": 8.4,
+     "show": 2.2,
+     "z_keys": [
+      [
+       2.2,
+       8.4
+      ],
+      [
+       3.5,
+       10.8
+      ]
+     ],
+     "walk": [
+      [
+       2.2,
+       4.6,
+       -0.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    },
+    {
+     "id": "d",
+     "at": [
+      1.2,
+      -1,
+      0
+     ],
+     "style": "note",
+     "z": 8.2,
+     "show": 2.7,
+     "z_keys": [
+      [
+       2.7,
+       8.2
+      ],
+      [
+       4.0,
+       10.6
+      ]
+     ],
+     "walk": [
+      [
+       2.7,
+       0.19999999999999996,
+       -0.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "rua",
+     "pos": [
+      2,
+      -4,
+      0
+     ],
+     "size": [
+      10,
+      2,
+      13
+     ]
+    },
+    {
+     "name": "g",
+     "pos": [
+      2.6,
+      -2.6,
+      3
+     ],
+     "size": [
+      5,
+      3,
+      7.5
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "E eu abri a porta.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     -7.6,
+     -6.4,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "prop:porta"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -8.5,
+      -17.5,
+      0
+     ],
+     "style": "drawers",
+     "scale": 0.92
+    }
+   ],
+   "frames": [
+    {
+     "name": "luz",
+     "pos": [
+      -8.5,
+      -12,
+      0
+     ],
+     "size": [
+      5,
+      1,
+      9
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "door_open",
+     "w2",
+     0.9
+    ]
+   ],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      0.01,
+      0.01,
+      0.01
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    }
+   ]
+  },
+  {
+   "text": "A luz dele ficou vermelha.",
+   "set": "drawer_street",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:cab",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      2.6,
+      -2.6,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0,
+     "hide": "w3"
+    },
+    {
+     "id": "r",
+     "at": [
+      2.6,
+      -2.6,
+      0
+     ],
+     "style": "drawers:red",
+     "scale": 1.0,
+     "show": "w3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "cab",
+     "pos": [
+      2.6,
+      -2.6,
+      5.6
+     ],
+     "size": [
+      4,
+      3,
+      4.2
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.9
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Eu corri.",
+   "set": "drawer_street",
+   "place": {
+    "teo": [
+     6,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -6,
+      5
+     ]
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Ele veio atrás, batendo todas as gavetas.",
+   "set": "drawer_street",
+   "place": {
+    "teo": [
+     2,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -28,
+      3
+     ]
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:g",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 36,
+     "world_az": true
+    },
+    {
+     "on": "prop:gg",
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": -14,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      9,
+      -1,
+      90
+     ],
+     "style": "drawers:red:slam",
+     "scale": 1.0,
+     "walk": [
+      [
+       0,
+       1.5,
+       -1
+      ]
+     ],
+     "speed": 9,
+     "hide": "w3"
+    },
+    {
+     "id": "h",
+     "at": [
+      0,
+      -1,
+      20
+     ],
+     "style": "drawers:red:slam",
+     "scale": 1.0,
+     "show": "w3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      4,
+      -1,
+      0
+     ],
+     "size": [
+      6,
+      3,
+      9.6
+     ]
+    },
+    {
+     "name": "gg",
+     "pos": [
+      0,
+      -1,
+      2.4
+     ],
+     "size": [
+      4.6,
+      3,
+      7
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "metal",
+     0.2,
+     0.5
+    ],
+    [
+     "metal",
+     0.6,
+     0.5
+    ],
+    [
+     "metal",
+     "w3",
+     0.6
+    ],
+    [
+     "metal",
+     "w4",
+     0.6
+    ],
+    [
+     "metal",
+     "w5",
+     0.6
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Pela rua,",
+   "set": "drawer_street",
+   "place": {
+    "teo": [
+     8,
+     1.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -14,
+      1.5
+     ]
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:c",
+     "at": 0,
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      17,
+      -1,
+      90
+     ],
+     "style": "drawers:red:slam",
+     "scale": 1.0,
+     "walk": [
+      [
+       0,
+       -6,
+       -1
+      ]
+     ],
+     "speed": 13
+    }
+   ],
+   "frames": [
+    {
+     "name": "c",
+     "pos": [
+      6,
+      0,
+      0
+     ],
+     "size": [
+      10.5,
+      3,
+      9.5
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "pela ponte,",
+   "set": "memory_bridge",
+   "place": {
+    "teo": [
+     6,
+     1.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -16,
+      1.5
+     ]
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:c",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      14,
+      0,
+      90
+     ],
+     "style": "drawers:red:slam",
+     "scale": 1.0,
+     "walk": [
+      [
+       0,
+       -8,
+       0
+      ]
+     ],
+     "speed": 13
+    }
+   ],
+   "frames": [
+    {
+     "name": "c",
+     "pos": [
+      4,
+      0,
+      0
+     ],
+     "size": [
+      10.5,
+      3,
+      9.5
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "pelo telhado.",
+   "set": "memory_roofs",
+   "place": {
+    "teo": [
+     8,
+     1.2,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -16,
+      1.2
+     ]
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:c",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      16,
+      0.2,
+      90
+     ],
+     "style": "drawers:red:slam",
+     "scale": 1.0,
+     "walk": [
+      [
+       0,
+       -8,
+       0.2
+      ]
+     ],
+     "speed": 13
+    }
+   ],
+   "frames": [
+    {
+     "name": "c",
+     "pos": [
+      5,
+      0,
+      0
+     ],
+     "size": [
+      10.5,
+      3,
+      9.5
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Até que eu caí num beco sem saída.",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     0,
+     -6,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      -20
+     ],
+     "stop": true
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "teo",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 0
+    },
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_head",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:beco",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "teo",
+     "at": "w5",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [
+    {
+     "name": "beco",
+     "pos": [
+      0,
+      -16,
+      0
+     ],
+     "size": [
+      12,
+      2,
+      13
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.8
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Tentei pagar pra ele ir embora.",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     0,
+     -11.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "on": [
+      "teo",
+      "prop:g"
+     ],
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 172,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      0,
+      -1,
+      180
+     ],
+     "style": "drawers:red",
+     "scale": 1.0,
+     "show": "w3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      5,
+      3,
+      9.6
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Ofereci meu Natal.",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     0,
+     -19,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a",
+     "at": [
+      1.0,
+      -16.6,
+      0
+     ],
+     "style": "memo:#7be08a",
+     "z": 3.4,
+     "hover": 0.12,
+     "scale": 1.2
+    },
+    {
+     "id": "b",
+     "at": [
+      -1.0,
+      -16.6,
+      0
+     ],
+     "style": "memo:#ff6a5a",
+     "z": 3.6,
+     "hover": 0.12,
+     "scale": 1.2
+    }
+   ],
+   "frames": [],
+   "signs": [
+    {
+     "text": "NATAL",
+     "pos": [
+      0,
+      -19.6,
+      7.2
+     ],
+     "size": 0.75,
+     "show": "w2",
+     "color": "#7be08a"
+    }
+   ],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Ofereci até a prova de matemática.",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     0,
+     -19,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [
+    {
+     "text": "NOTA 2",
+     "pos": [
+      0,
+      -19.6,
+      7.2
+     ],
+     "size": 0.75,
+     "show": "w3",
+     "color": "#ff5a4a",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Ele não quis nada.",
+   "set": "memory_alley",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:cab",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      0,
+      -8,
+      0
+     ],
+     "style": "drawers:red",
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "cab",
+     "pos": [
+      0,
+      -8,
+      5.4
+     ],
+     "size": [
+      4,
+      3,
+      4.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Ele chegou bem perto.",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     3.6,
+     -14,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "prop:g"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -5.5,
+      -14,
+      -90
+     ],
+     "style": "drawers:red",
+     "scale": 1.0,
+     "walk": [
+      [
+       0,
+       -1.6,
+       -14
+      ]
+     ],
+     "speed": 3.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      -2,
+      -14,
+      0
+     ],
+     "size": [
+      4,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.7
+    ],
+    [
+     "thud",
+     0.9,
+     0.8
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "A luz ficou amarelinha.",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     3.6,
+     -14,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "neutral",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "prop:g"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -1.6,
+      -14,
+      -60
+     ],
+     "style": "drawers:red",
+     "scale": 1.0,
+     "hide": "w2"
+    },
+    {
+     "id": "h",
+     "at": [
+      -1.6,
+      -14,
+      -60
+     ],
+     "style": "drawers",
+     "scale": 1.0,
+     "show": "w2"
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      -1.6,
+      -14,
+      0
+     ],
+     "size": [
+      4,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "E uma gaveta abriu, bem devagar.",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     4.6,
+     -12,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:g",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -14,
+     "world_az": true
+    },
+    {
+     "on": "prop:gav",
+     "at": "w3",
+     "size": "medium",
+     "height": "high",
+     "az": -16,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0,
+     "hide": "w3"
+    },
+    {
+     "id": "h",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "drawers:one",
+     "scale": 1.0,
+     "show": "w3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      0,
+      -14,
+      2
+     ],
+     "size": [
+      4.5,
+      3,
+      7.5
+     ]
+    },
+    {
+     "name": "gav",
+     "pos": [
+      0.84,
+      -12.2,
+      4.2
+     ],
+     "size": [
+      2.6,
+      2,
+      2.0
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "door_open",
+     "w3",
+     0.4
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Dentro tinha um desenho meu, com uma etiqueta:",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     8,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:d",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 5,
+     "world_az": true,
+     "amount": 0.2
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "drawing",
+     "z": 1.6,
+     "still": true,
+     "scale_keys": [
+      [
+       0,
+       0.15
+      ],
+      [
+       "w3",
+       1
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "d",
+     "pos": [
+      0,
+      -12,
+      1.7
+     ],
+     "size": [
+      5.4,
+      0.5,
+      5.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.6
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Téo, meu irmão.",
+   "set": "memory_alley",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:d",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -4,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "drawing",
+     "z": 1.6,
+     "still": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "d",
+     "pos": [
+      0,
+      -12,
+      -0.2
+     ],
+     "size": [
+      5,
+      0.5,
+      5
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Eu tinha um irmão.",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     0,
+     -14,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 8
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": "w2",
+     "turn": 0,
+     "nod": -6
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w3",
+     "face": "cry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "O nome dele era Bento.",
+   "set": "drawer_street",
+   "place": {
+    "teo": [
+     2.4,
+     2,
+     20
+    ],
+    "bento": [
+     -2.2,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "bento",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "bento",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hips",
+     "face": "happy",
+     "keep": true
+    },
+    {
+     "who": "teo",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "bento"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [
+    {
+     "text": "BENTO",
+     "over": "bento",
+     "z": 6.9,
+     "size": 0.75,
+     "show": "w4",
+     "color": "#ffb347"
+    }
+   ],
+   "sfx": [],
+   "props": [],
+   "look": {
+    "exposure": 0.05,
+    "contrast": 0.1,
+    "texture": 1.0,
+    "haze": {
+     "color": "#ffd9a8",
+     "start": 60.0,
+     "scale": 200.0,
+     "max": 0.6
+    },
+    "sun": {
+     "energy": 4.4,
+     "elev": 36.0,
+     "az": -28.0,
+     "color": "#ffd7a0",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#a8b4ec",
+     "strength": 0.7
+    },
+    "sky": [
+     [
+      0.0,
+      "#ffe3b0"
+     ],
+     [
+      0.12,
+      "#a9d8f0"
+     ],
+     [
+      0.5,
+      "#5aa9e8"
+     ],
+     [
+      1.0,
+      "#2f6fc4"
+     ]
+    ],
+    "clouds": [
+     [
+      0.5,
+      "#ffe9d0"
+     ],
+     [
+      0.75,
+      "#ffffff"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Quando eu fiquei doente,",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     10.5,
+     -2,
+     0
+    ],
+    "bento": [
+     4.6,
+     -3,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "lie",
+     "at": 0,
+     "x": 10.5,
+     "y": -3.2,
+     "z": 3.1,
+     "yaw": 180,
+     "face": "pain"
+    },
+    {
+     "who": "bento",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "bento",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_face",
+     "face": "sad",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "bento",
+      "prop:cama"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [
+    {
+     "name": "cama",
+     "pos": [
+      10,
+      -5,
+      2
+     ],
+     "size": [
+      5,
+      7,
+      2.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "o remédio era caro demais.",
+   "set": "memory_shop",
+   "place": {
+    "bento": [
+     4.4,
+     1.6,
+     25
+    ],
+    "celeste": [
+     0,
+     -5.6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "bento",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "bento",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "bento",
+      "celeste",
+      "prop:remédio"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [
+    {
+     "text": "CUSTA TUDO",
+     "pos": [
+      0.9,
+      -3,
+      7.6
+     ],
+     "size": 0.5,
+     "show": "w2",
+     "color": "#ff5a4a"
+    }
+   ],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -1.8,
+      -2.6,
+      3.35
+     ],
+     "size": [
+      0.8,
+      0.8,
+      1.3
+     ],
+     "color": "#5fd08a",
+     "name": "remédio"
+    },
+    {
+     "pos": [
+      -1.8,
+      -2.6,
+      4.65
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.35
+     ],
+     "color": "#f8f6f0"
+    }
+   ]
+  },
+  {
+   "text": "Então ele pagou com todas as lembranças que a gente tinha dele.",
+   "set": "memory_shop",
+   "place": {
+    "bento": [
+     2.4,
+     1.6,
+     10
+    ],
+    "celeste": [
+     -1.6,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bento",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "sad",
+     "keep": true
+    },
+    {
+     "who": "bento",
+     "do": "face",
+     "at": "w4",
+     "face": "cry"
+    },
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "grin",
+     "keep": true
+    },
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "evil",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bento",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "on": [
+      "bento",
+      "celeste"
+     ],
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "celeste",
+     "at": "w8",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m0",
+     "at": [
+      2.8,
+      1.8,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 4.4,
+     "hover": 0.12,
+     "show": 0.0,
+     "walk": [
+      [
+       0.5,
+       -1.4,
+       -3.2
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "m1",
+     "at": [
+      1.7799999999999998,
+      1.8,
+      0
+     ],
+     "style": "memo:#8fe3ff",
+     "z": 4.75,
+     "hover": 0.12,
+     "show": 0.12,
+     "walk": [
+      [
+       0.74,
+       -0.4999999999999999,
+       -3.2
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "m2",
+     "at": [
+      3.24,
+      1.8,
+      0
+     ],
+     "style": "memo:#ff9ecb",
+     "z": 5.1000000000000005,
+     "hover": 0.12,
+     "show": 0.24,
+     "walk": [
+      [
+       0.98,
+       0.40000000000000013,
+       -3.2
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "m3",
+     "at": [
+      1.3399999999999999,
+      1.8,
+      0
+     ],
+     "style": "memo:#b6f09c",
+     "z": 5.45,
+     "hover": 0.12,
+     "show": 0.36,
+     "walk": [
+      [
+       1.22,
+       -1.4,
+       -3.2
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "m4",
+     "at": [
+      3.6799999999999997,
+      1.8,
+      0
+     ],
+     "style": "memo:#ffb347",
+     "z": 5.800000000000001,
+     "hover": 0.12,
+     "show": 0.48,
+     "walk": [
+      [
+       1.46,
+       -0.4999999999999999,
+       -3.2
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "m5",
+     "at": [
+      0.8999999999999999,
+      1.8,
+      0
+     ],
+     "style": "memo:#c6a4ff",
+     "z": 6.15,
+     "hover": 0.12,
+     "show": 0.6,
+     "walk": [
+      [
+       1.7,
+       0.40000000000000013,
+       -3.2
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "m6",
+     "at": [
+      4.12,
+      1.8,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 6.5,
+     "hover": 0.12,
+     "show": 0.72,
+     "walk": [
+      [
+       1.94,
+       -1.4,
+       -3.2
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "m7",
+     "at": [
+      0.45999999999999996,
+      1.8,
+      0
+     ],
+     "style": "memo:#8fe3ff",
+     "z": 6.85,
+     "hover": 0.12,
+     "show": 0.84,
+     "walk": [
+      [
+       2.1799999999999997,
+       -0.4999999999999999,
+       -3.2
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "m8",
+     "at": [
+      4.5600000000000005,
+      1.8,
+      0
+     ],
+     "style": "memo:#ff9ecb",
+     "z": 7.2,
+     "hover": 0.12,
+     "show": 0.96,
+     "walk": [
+      [
+       2.42,
+       0.40000000000000013,
+       -3.2
+      ]
+     ],
+     "speed": 3.6
+    },
+    {
+     "id": "m9",
+     "at": [
+      0.020000000000000018,
+      1.8,
+      0
+     ],
+     "style": "memo:#b6f09c",
+     "z": 7.550000000000001,
+     "hover": 0.12,
+     "show": 1.08,
+     "walk": [
+      [
+       2.66,
+       -1.4,
+       -3.2
+      ]
+     ],
+     "speed": 3.6
+    }
+   ],
+   "frames": [],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     0.2,
+     0.6
+    ],
+    [
+     "sparkle",
+     "w5",
+     0.5
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "E nessa cidade, quem é esquecido por todo mundo vira bicho.",
+   "set": "drawer_street",
+   "place": {
+    "bento": [
+     0,
+     1.5,
+     0
+    ],
+    "dex": [
+     8,
+     -3.5,
+     0
+    ],
+    "padeiro": [
+     -9,
+     -6.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bento",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "dex",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -6,
+      -3.5
+     ]
+    },
+    {
+     "who": "padeiro",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      6,
+      -6.2
+     ]
+    },
+    {
+     "who": "bento",
+     "do": "look",
+     "at": "w2",
+     "turn": 30,
+     "nod": 0
+    },
+    {
+     "who": "bento",
+     "do": "look",
+     "at": "w4",
+     "turn": 0,
+     "nod": 16
+    },
+    {
+     "who": "bento",
+     "do": "face",
+     "at": "w6",
+     "face": "teary"
+    },
+    {
+     "who": "bento",
+     "do": "turkey",
+     "at": "w8",
+     "id": "g"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bento",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "on": "bento",
+     "at": "w4",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "on": [
+      "bento",
+      "prop:g"
+     ],
+     "at": "w7",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      0,
+      1.5,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0,
+     "show": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "size": [
+      5,
+      3,
+      9.6
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "riser",
+     "w5",
+     0.5
+    ],
+    [
+     "thud",
+     "w8",
+     0.9
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Ele nunca roubou nada.",
+   "set": "drawer_street",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:cab",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      0,
+      1.5,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "cab",
+     "pos": [
+      0,
+      1.5,
+      5.2
+     ],
+     "size": [
+      4.2,
+      3,
+      4.6
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Ele só guardava o que era nosso.",
+   "set": "drawer_street",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:g",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "style": "drawers:one",
+     "scale": 1.0
+    },
+    {
+     "id": "m0",
+     "at": [
+      5.5,
+      3.2,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 0.3,
+     "hover": 0.12,
+     "walk": [
+      [
+       0.15,
+       0.8,
+       1.6
+      ]
+     ],
+     "speed": 4.2,
+     "z_keys": [
+      [
+       0.15,
+       0.3
+      ],
+      [
+       1.2,
+       4.4
+      ]
+     ]
+    },
+    {
+     "id": "m1",
+     "at": [
+      2.9,
+      3.2,
+      0
+     ],
+     "style": "memo:#8fe3ff",
+     "z": 0.3,
+     "hover": 0.12,
+     "walk": [
+      [
+       0.32999999999999996,
+       0.8,
+       1.6
+      ]
+     ],
+     "speed": 4.2,
+     "z_keys": [
+      [
+       0.32999999999999996,
+       0.3
+      ],
+      [
+       1.3199999999999998,
+       4.4
+      ]
+     ]
+    },
+    {
+     "id": "m2",
+     "at": [
+      0.2999999999999998,
+      3.2,
+      0
+     ],
+     "style": "memo:#ff9ecb",
+     "z": 0.3,
+     "hover": 0.12,
+     "walk": [
+      [
+       0.51,
+       0.8,
+       1.6
+      ]
+     ],
+     "speed": 4.2,
+     "z_keys": [
+      [
+       0.51,
+       0.3
+      ],
+      [
+       1.44,
+       4.4
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "at": [
+      -2.3000000000000007,
+      3.2,
+      0
+     ],
+     "style": "memo:#b6f09c",
+     "z": 0.3,
+     "hover": 0.12,
+     "walk": [
+      [
+       0.6900000000000001,
+       0.8,
+       1.6
+      ]
+     ],
+     "speed": 4.2,
+     "z_keys": [
+      [
+       0.6900000000000001,
+       0.3
+      ],
+      [
+       1.56,
+       4.4
+      ]
+     ]
+    },
+    {
+     "id": "m4",
+     "at": [
+      -4.9,
+      3.2,
+      0
+     ],
+     "style": "memo:#ffb347",
+     "z": 0.3,
+     "hover": 0.12,
+     "walk": [
+      [
+       0.87,
+       0.8,
+       1.6
+      ]
+     ],
+     "speed": 4.2,
+     "z_keys": [
+      [
+       0.87,
+       0.3
+      ],
+      [
+       1.68,
+       4.4
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      6,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     0.4,
+     0.5
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "A dona Celeste sabia.",
+   "set": "memory_shop",
+   "place": {
+    "celeste": [
+     0,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "evil",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "celeste",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "amount": 0.35
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [
+    [
+     "riser",
+     0.1,
+     0.4
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Ela mentia pra ninguém abrir a porta.",
+   "set": "memory_shop",
+   "place": {
+    "celeste": [
+     0,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "evil",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:loja",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [
+    {
+     "name": "loja",
+     "pos": [
+      0,
+      -5,
+      1
+     ],
+     "size": [
+      8,
+      3,
+      10
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Então eu assobiei.",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     3.4,
+     -13,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": "w1",
+     "turn": 0,
+     "nod": -10
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w2",
+     "face": "blushing"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "prop:g"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "teo",
+     "at": "w2",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -1.8,
+      -14,
+      -50
+     ],
+     "style": "drawers",
+     "scale": 1.0
+    },
+    {
+     "id": "a",
+     "at": [
+      4.6,
+      -12,
+      0
+     ],
+     "style": "note",
+     "z": 5.0,
+     "show": 1.2,
+     "z_keys": [
+      [
+       1.2,
+       5.0
+      ],
+      [
+       2.5,
+       6.6
+      ]
+     ],
+     "walk": [
+      [
+       1.2,
+       5.3999999999999995,
+       -11.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 0.7
+    },
+    {
+     "id": "b",
+     "at": [
+      2.2,
+      -12,
+      0
+     ],
+     "style": "note",
+     "z": 5.2,
+     "show": 1.6,
+     "z_keys": [
+      [
+       1.6,
+       5.2
+      ],
+      [
+       2.9000000000000004,
+       6.800000000000001
+      ]
+     ],
+     "walk": [
+      [
+       1.6,
+       1.4000000000000001,
+       -11.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 0.7
+    },
+    {
+     "id": "c",
+     "at": [
+      4.4,
+      -12,
+      0
+     ],
+     "style": "note",
+     "z": 5.2,
+     "show": 2.1,
+     "z_keys": [
+      [
+       2.1,
+       5.2
+      ],
+      [
+       3.4000000000000004,
+       6.800000000000001
+      ]
+     ],
+     "walk": [
+      [
+       2.1,
+       5.2,
+       -11.9
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 0.7
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      -1.8,
+      -14,
+      0
+     ],
+     "size": [
+      4,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "E ele assobiou o resto.",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     3.8,
+     -13,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:cab",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "on": [
+      "teo",
+      "prop:g"
+     ],
+     "at": "w4",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -1.8,
+      -14,
+      -15
+     ],
+     "style": "drawers",
+     "scale": 1.0
+    },
+    {
+     "id": "a",
+     "at": [
+      -0.8,
+      -12.4,
+      0
+     ],
+     "style": "note",
+     "z": 8.2,
+     "show": 1.3,
+     "z_keys": [
+      [
+       1.3,
+       8.2
+      ],
+      [
+       2.6,
+       10.6
+      ]
+     ],
+     "walk": [
+      [
+       1.3,
+       0.3999999999999999,
+       -12.3
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    },
+    {
+     "id": "b",
+     "at": [
+      -3.0,
+      -12.4,
+      0
+     ],
+     "style": "note",
+     "z": 8.4,
+     "show": 1.7,
+     "z_keys": [
+      [
+       1.7,
+       8.4
+      ],
+      [
+       3.0,
+       10.8
+      ]
+     ],
+     "walk": [
+      [
+       1.7,
+       -4.0,
+       -12.3
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    },
+    {
+     "id": "c",
+     "at": [
+      -0.6,
+      -12.4,
+      0
+     ],
+     "style": "note",
+     "z": 8.4,
+     "show": 2.2,
+     "z_keys": [
+      [
+       2.2,
+       8.4
+      ],
+      [
+       3.5,
+       10.8
+      ]
+     ],
+     "walk": [
+      [
+       2.2,
+       0.6,
+       -12.3
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    },
+    {
+     "id": "d",
+     "at": [
+      -3.2,
+      -12.4,
+      0
+     ],
+     "style": "note",
+     "z": 8.2,
+     "show": 2.7,
+     "z_keys": [
+      [
+       2.7,
+       8.2
+      ],
+      [
+       4.0,
+       10.6
+      ]
+     ],
+     "walk": [
+      [
+       2.7,
+       -4.2,
+       -12.3
+      ]
+     ],
+     "speed": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "cab",
+     "pos": [
+      -1.8,
+      -14,
+      5.2
+     ],
+     "size": [
+      4.2,
+      3,
+      4.6
+     ]
+    },
+    {
+     "name": "g",
+     "pos": [
+      -1.8,
+      -14,
+      0
+     ],
+     "size": [
+      4,
+      3,
+      10.5
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "As gavetas abriram todas de uma vez,",
+   "set": "memory_alley",
+   "place": {
+    "teo": [
+     5,
+     -11,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:g",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": -8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "drawers",
+     "scale": 1.0,
+     "hide": "w1"
+    },
+    {
+     "id": "h",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "drawers:open",
+     "scale": 1.0,
+     "show": "w1"
+    },
+    {
+     "id": "s",
+     "at": [
+      0,
+      -13,
+      0
+     ],
+     "style": "swarm",
+     "z": 1.5,
+     "show": "w2",
+     "scale_keys": [
+      [
+       "w2",
+       0.1
+      ],
+      [
+       "w6",
+       0.9
+      ]
+     ],
+     "still": false
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      0,
+      -14,
+      0
+     ],
+     "size": [
+      6.5,
+      3,
+      11
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "metal",
+     "w1",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w2",
+     0.8
+    ],
+    [
+     "riser",
+     "w2",
+     0.5
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "e as lembranças voaram pela cidade,",
+   "set": "memory_roofs",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:c",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "s",
+     "at": [
+      4,
+      -6,
+      0
+     ],
+     "style": "swarm",
+     "z": -6,
+     "scale": 1.3,
+     "z_keys": [
+      [
+       0,
+       -9
+      ],
+      [
+       2.0,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "q",
+     "at": [
+      -6,
+      -12,
+      60
+     ],
+     "style": "swarm",
+     "z": -6,
+     "scale": 1.2,
+     "z_keys": [
+      [
+       0,
+       -12
+      ],
+      [
+       2.0,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "u",
+     "at": [
+      12,
+      -14,
+      140
+     ],
+     "style": "swarm",
+     "scale": 1.2,
+     "z_keys": [
+      [
+       0,
+       -14
+      ],
+      [
+       2.0,
+       1
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "c",
+     "pos": [
+      4,
+      -4,
+      0
+     ],
+     "size": [
+      13,
+      3,
+      13
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.7
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "feito vaga-lumes.",
+   "set": "drawer_street",
+   "place": {
+    "dex": [
+     4.6,
+     2,
+     0
+    ],
+    "padeiro": [
+     0.4,
+     1,
+     0
+    ],
+    "vizinho": [
+     -4,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": -26
+    },
+    {
+     "who": "padeiro",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": -26
+    },
+    {
+     "who": "vizinho",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": -26
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "padeiro",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "vizinho",
+     "do": "pose",
+     "at": 0.5,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "dex",
+      "padeiro",
+      "vizinho"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "s",
+     "at": [
+      0,
+      -2.5,
+      0
+     ],
+     "style": "swarm",
+     "z": 3,
+     "z_keys": [
+      [
+       0,
+       5
+      ],
+      [
+       1.6,
+       3.5
+      ]
+     ]
+    }
+   ],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Minha mãe saiu na rua e gritou:",
+   "set": "drawer_street",
+   "place": {
+    "mae": [
+     2.9,
+     -6.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "mae",
+     "do": "run",
+     "at": 0.1,
+     "to": [
+      0,
+      3
+     ],
+     "stop": true
+    },
+    {
+     "who": "mae",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up",
+     "face": "cry",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "mae",
+      "prop:casa"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "pose_at": "w3"
+    },
+    {
+     "on": "mae",
+     "at": "w4",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "s",
+     "at": [
+      0,
+      -3,
+      0
+     ],
+     "style": "swarm",
+     "z": 7
+    }
+   ],
+   "frames": [
+    {
+     "name": "casa",
+     "pos": [
+      1.5,
+      -7,
+      0
+     ],
+     "size": [
+      8,
+      1,
+      9
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "door_open",
+     0,
+     0.8
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Bento!",
+   "set": "drawer_street",
+   "place": {
+    "mae": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mae",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "s",
+     "at": [
+      0,
+      -3,
+      0
+     ],
+     "style": "swarm",
+     "z": 5
+    }
+   ],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Uma gaveta caiu.",
+   "set": "memory_alley",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:g",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "drawers:open",
+     "scale": 1.0
+    },
+    {
+     "id": "l",
+     "at": [
+      2.4,
+      -10.6,
+      30
+     ],
+     "style": "loose:1",
+     "z_keys": [
+      [
+       0,
+       6
+      ],
+      [
+       "w2",
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      0.8,
+      -13,
+      0
+     ],
+     "size": [
+      6,
+      3,
+      9
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.9
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Depois outra.",
+   "set": "memory_alley",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:l",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "drawers:open",
+     "scale": 1.0
+    },
+    {
+     "id": "l",
+     "at": [
+      2.4,
+      -10.6,
+      30
+     ],
+     "style": "loose:1",
+     "still": true
+    },
+    {
+     "id": "m",
+     "at": [
+      -1.8,
+      -10.4,
+      -25
+     ],
+     "style": "loose:4",
+     "z_keys": [
+      [
+       0,
+       6
+      ],
+      [
+       0.35,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "n",
+     "at": [
+      0.2,
+      -9.6,
+      5
+     ],
+     "style": "loose:7",
+     "z_keys": [
+      [
+       0.3,
+       7
+      ],
+      [
+       0.7,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "l",
+     "pos": [
+      0,
+      -10.6,
+      0
+     ],
+     "size": [
+      6.5,
+      3,
+      4.6
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "thud",
+     0.35,
+     0.9
+    ],
+    [
+     "thud",
+     0.7,
+     0.9
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "E no meio delas, tinha um menino.",
+   "set": "memory_alley",
+   "place": {
+    "bento": [
+     0,
+     -15,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bento",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "bento",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 26
+    },
+    {
+     "who": "bento",
+     "do": "look",
+     "at": "w4",
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "bento",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "bento",
+     "do": "face",
+     "at": "w6",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:m",
+     "at": 0,
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "bento",
+     "at": "w4",
+     "size": "close",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "l0",
+     "at": [
+      2.6,
+      -13.4,
+      30
+     ],
+     "style": "loose:0",
+     "z": 0,
+     "still": true
+    },
+    {
+     "id": "l1",
+     "at": [
+      -2.6,
+      -13.6,
+      -25
+     ],
+     "style": "loose:1",
+     "z": 0,
+     "still": true
+    },
+    {
+     "id": "l2",
+     "at": [
+      1.2,
+      -12.0,
+      5
+     ],
+     "style": "loose:2",
+     "z": 0,
+     "still": true
+    },
+    {
+     "id": "l3",
+     "at": [
+      -1.4,
+      -11.9,
+      14
+     ],
+     "style": "loose:3",
+     "z": 0,
+     "still": true
+    },
+    {
+     "id": "l4",
+     "at": [
+      3.2,
+      -16.2,
+      60
+     ],
+     "style": "loose:4",
+     "z": 0,
+     "still": true
+    },
+    {
+     "id": "l5",
+     "at": [
+      -3.4,
+      -16.0,
+      -50
+     ],
+     "style": "loose:5",
+     "z": 0,
+     "still": true
+    },
+    {
+     "id": "l6",
+     "at": [
+      3.0,
+      -15.4,
+      10
+     ],
+     "style": "loose:6",
+     "z": 1.0,
+     "still": true
+    },
+    {
+     "id": "l7",
+     "at": [
+      -3.0,
+      -15.2,
+      -14
+     ],
+     "style": "loose:7",
+     "z": 1.0,
+     "still": true
+    },
+    {
+     "id": "s",
+     "at": [
+      0,
+      -16,
+      0
+     ],
+     "style": "swarm",
+     "z": 5,
+     "scale": 0.8
+    }
+   ],
+   "frames": [
+    {
+     "name": "m",
+     "pos": [
+      0,
+      -14.5,
+      0
+     ],
+     "size": [
+      7,
+      4,
+      5.5
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.8
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "E a dona Celeste?",
+   "set": "memory_shop",
+   "place": {
+    "celeste": [
+     0,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "celeste",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "celeste",
+     "do": "look",
+     "at": "w2",
+     "turn": 30,
+     "nod": 0
+    },
+    {
+     "who": "celeste",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "celeste",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [
+    [
+     "ding",
+     0.1,
+     0.4
+    ]
+   ],
+   "props": []
+  },
+  {
+   "text": "Agora ela paga tudo em dobro.",
+   "set": "memory_shop",
+   "place": {
+    "celeste": [
+     -3.4,
+     1.6,
+     -25
+    ],
+    "padeiro": [
+     2.4,
+     1.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "sad",
+     "keep": true
+    },
+    {
+     "who": "padeiro",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "celeste",
+      "padeiro"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a",
+     "at": [
+      -1.8,
+      2.2,
+      0
+     ],
+     "style": "memo:#ffd36a",
+     "z": 3.4,
+     "hover": 0.12,
+     "walk": [
+      [
+       "w2",
+       1.6,
+       2.2
+      ]
+     ],
+     "speed": 3.4,
+     "scale": 1.2
+    },
+    {
+     "id": "b",
+     "at": [
+      -2.0,
+      2.4,
+      0
+     ],
+     "style": "memo:#8fe3ff",
+     "z": 4.6,
+     "hover": 0.12,
+     "walk": [
+      [
+       "w3",
+       1.5,
+       2.4
+      ]
+     ],
+     "speed": 3.4,
+     "scale": 1.2
+    }
+   ],
+   "frames": [],
+   "signs": [
+    {
+     "text": "x2",
+     "pos": [
+      -0.4,
+      1.4,
+      7.2
+     ],
+     "size": 0.95,
+     "show": "w5",
+     "color": "#ff5a4a"
+    }
+   ],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Já esqueceu até por que era má.",
+   "set": "memory_shop",
+   "place": {
+    "celeste": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "celeste",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "celeste",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug",
+     "face": "happy",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "celeste",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": []
+  },
+  {
+   "text": "Hoje, os três pratos têm dono.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     -6.8,
+     -6.7,
+     0
+    ],
+    "mae": [
+     -3,
+     -6.7,
+     0
+    ],
+    "bento": [
+     0.8,
+     -6.7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mae",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "bento",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mae",
+     "do": "look",
+     "at": "w2",
+     "turn": -20,
+     "nod": 0
+    },
+    {
+     "who": "teo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "neutral",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "bento",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teo",
+      "mae",
+      "bento"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "E a foto tá completa.",
+   "set": "memory_home",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:f",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -5,
+     "world_az": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ffull",
+     "at": [
+      0,
+      2,
+      0
+     ],
+     "style": "photo:full",
+     "still": true,
+     "z": 2.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      2,
+      2.2
+     ],
+     "size": [
+      5,
+      0.5,
+      5.6
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Quer dizer, quase.",
+   "set": "memory_home",
+   "place": {
+    "teo": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": 14
+    },
+    {
+     "who": "teo",
+     "do": "face",
+     "at": "w2",
+     "face": "sus"
+    },
+    {
+     "who": "teo",
+     "do": "look",
+     "at": "w2",
+     "turn": 0,
+     "nod": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teo",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "turkeys": [],
+   "frames": [],
+   "signs": [],
+   "sfx": [],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  },
+  {
+   "text": "Do lado do Bento, apareceu outro buraco branco.",
+   "set": "memory_home",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:f",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 4,
+     "world_az": true
+    },
+    {
+     "on": "prop:buraco",
+     "at": "w5",
+     "size": "medium",
+     "height": "chest",
+     "az": -4,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ffull",
+     "at": [
+      0,
+      2,
+      0
+     ],
+     "style": "photo:full",
+     "still": true,
+     "z": 2.2,
+     "hide": "w4"
+    },
+    {
+     "id": "fnext",
+     "at": [
+      0,
+      2,
+      0
+     ],
+     "style": "photo:next",
+     "still": true,
+     "z": 2.2,
+     "show": "w4"
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      2,
+      2.2
+     ],
+     "size": [
+      5,
+      0.5,
+      5.6
+     ]
+    },
+    {
+     "name": "buraco",
+     "pos": [
+      -1.4,
+      2,
+      3.6
+     ],
+     "size": [
+      2.4,
+      0.5,
+      3.2
+     ]
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "riser",
+     "w3",
+     0.5
+    ],
+    [
+     "thud",
+     "w4",
+     0.8
+    ]
+   ],
+   "props": [
+    {
+     "pos": [
+      -8.5,
+      -12.0,
+      0
+     ],
+     "size": [
+      5.0,
+      0.5,
+      9.4
+     ],
+     "color": "#2f6fb5",
+     "name": "porta"
+    },
+    {
+     "pos": [
+      -6.6,
+      -11.6,
+      4.4
+     ],
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "color": "#ffd878"
+    }
+   ]
+  }
+ ]
+}

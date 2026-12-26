@@ -1,0 +1,15 @@
+{
+  "use": "cobbled night street of crooked houses with lamp posts (long, for chases)",
+  "look": "moonlit",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -60,
+    -6,
+    60,
+    12
+  ],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

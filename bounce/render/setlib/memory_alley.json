@@ -1,0 +1,15 @@
+{
+  "use": "narrow brick dead-end alley at night",
+  "look": "moonlit",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -8,
+    -24,
+    8,
+    14
+  ],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

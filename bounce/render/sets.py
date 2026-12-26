@@ -102,6 +102,21 @@ LOOKS["cellar"] = dict(        # torch-lit stone cellar
     sun=dict(energy=0.0, elev=40.0, az=40.0, color="#9fb4ff", angle=4.0, shadow=False),
     ambient=dict(color="#6a5a9a", strength=0.6), lights=1.0,
     sky=[(0.0, "#0f0b16"), (1.0, "#0f0b16")], clouds=[(0.5, "#0f0b16"), (0.75, "#0f0b16")])
+LOOKS["moonlit"] = dict(       # storybook night: blue moonlight, warm windows
+    exposure=0.5, sat=1.15, contrast=0.08, lift=(0.0, 0.0, 0.01), texture=0.8,
+    bloom=0.55, bloom_threshold=0.85, bloom_size=0.6,
+    haze=dict(color="#2a3468", start=50.0, scale=160.0, max=0.6),
+    dof=((18.0, 0.0), (10.0, 1.0), (5.5, 3.0)),
+    sun=dict(energy=3.4, elev=42.0, az=-32.0, color="#9db4ff", angle=2.0),
+    ambient=dict(color="#4f5ab4", strength=0.95), lights=1.0,
+    sky=[(0.0, "#3a4a94"), (0.3, "#1d2660"), (1.0, "#0a0e2a")], clouds=[(0.5, "#2b3668"), (0.75, "#4a588c")])
+LOOKS["lamplit"] = dict(       # cosy wooden room at night
+    exposure=0.4, sat=1.12, contrast=0.08, lift=(0.0, 0.0, 0.0), texture=0.6,
+    bloom=0.5, bloom_threshold=0.85, bloom_size=0.6, haze=None,
+    dof=((18.0, 0.0), (10.0, 1.0), (5.5, 3.0)),
+    sun=dict(energy=0.0, elev=40.0, az=40.0, color="#ffd9a0", angle=4.0, shadow=False),
+    ambient=dict(color="#a08ab8", strength=0.85), lights=1.0,
+    sky=[(0.0, "#3a4a94"), (0.3, "#1d2660"), (1.0, "#0a0e2a")], clouds=[(0.5, "#2b3668"), (0.75, "#4a588c")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
@@ -1162,6 +1177,9 @@ def _mover_pos(keys, t):
     return keys[-1][1:4]
 
 
+FLAT = ("shade", "photo", "drawing", "memo", "swarm", "loose", "note")    # never hidden as "blocking the lens"
+
+
 def update_movers(t, cam_pos, target):
     if not MOVERS or target is None:
         return
@@ -1334,10 +1352,13 @@ def prop(p, fps=24):
                     w.rotation_euler = (0, math.radians(-sx * (30 + 25 * math.sin(i / fps * 2 * math.pi * rate))),
                                         math.radians(sx * 10))           # V-shaped, beating around 30 deg up
                     w.keyframe_insert("rotation_euler", frame=i + 1)
+        if str(p.get("style")).startswith("drawers") and p.get("path"):
+            import creatures
+            creatures.animate_drawers(r, next((t for t, v in p.get("vis") or [] if v), 0.0), p["path"][-1][0], fps)
         if p.get("kind") == "turkey" and p.get("path"):
             sc = p.get("scale", 1.0) * (p.get("size_mult", 1.0))
             MOVERS.append(dict(objs=_all_children(r), keys=[(k[0], k[1], k[2], k[4] if len(k) > 4 else z)
-                                                             for k in p["path"]], half=(0.01,) * 3 if str(p.get("style")).startswith("shade") else (1.6 * sc, 1.6 * sc, 1.9 * sc),
+                                                             for k in p["path"]], half=(0.01,) * 3 if str(p.get("style")).startswith(FLAT) else (1.6 * sc, 1.6 * sc, 1.9 * sc),
                                vis=p.get("vis")))
         if p.get("vis") and p.get("kind") != "turkey":   # timed visibility keys (turkeys: per-frame, see MOVERS)
             obs = _all_children(r)

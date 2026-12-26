@@ -1,0 +1,15 @@
+{
+  "use": "old shop with a counter and shelves of glowing jars",
+  "look": "lamplit",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [
+    -13,
+    -1,
+    13,
+    10
+  ],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}
