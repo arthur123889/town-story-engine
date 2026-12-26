@@ -101,7 +101,7 @@ LOOKS["cellar"] = dict(        # torch-lit stone cellar
     dof=((18.0, 0.0), (10.0, 1.0), (5.5, 3.0)),
     sun=dict(energy=0.0, elev=40.0, az=40.0, color="#9fb4ff", angle=4.0, shadow=False),
     ambient=dict(color="#6a5a9a", strength=0.6), lights=1.0,
-    sky=[(0.0, "#0f0b16"), (1.0, "#0f0b16")])
+    sky=[(0.0, "#0f0b16"), (1.0, "#0f0b16")], clouds=[(0.5, "#0f0b16"), (0.75, "#0f0b16")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
