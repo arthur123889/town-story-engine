@@ -110,8 +110,11 @@ python .claude/skills/nessa-cidade/scripts/voz_pt.py <nome> --target <segundos>
 - Usa a voz Microsoft em português e, se ela falhar, a Kokoro (grátis, offline).
 - `--genero f` = voz feminina. `--provider edge|kokoro|elevenlabs` e `--voice <id>` escolhem a voz.
 - Grava `audio/vo.wav` e `timings.json`. O começo de cada frase é exato; o das palavras dentro dela é estimado.
-- O Antônio (`--provider edge --genero m`) é a voz preferida: tom leve e igual em todas as frases, sem engrossar. Trecho calmo é
-  a mesma voz, só mais baixa. Personagem que fala ganha outra voz, nunca a do narrador com o tom alterado.
+- **Voz preferida: Liam, do ElevenLabs** (id `TX3LPaxmHKxFdv7VOQHJ`, modelo `eleven_multilingual_v2`), com a chave do
+  usuário salva nos segredos de rede do ambiente (host `api.elevenlabs.io`, cabeçalho `xi-api-key`); nunca peça a chave no
+  chat. O plano grátis tem poucos créditos por mês e cada vídeo de 1 minuto gasta uns 1.100. Sem chave ou sem créditos,
+  use o Antônio (`--provider edge --genero m`), em tom leve e sem engrossar, e avise.
+- Trecho calmo é a mesma voz, só mais baixa. Personagem que fala ganha outra voz, nunca a do narrador alterada.
 - `--target` só acelera, até 1,25x. Se passar muito da duração, corte o roteiro.
 - Mudou o roteiro? Atualize `script.txt` e `plan.json` e rode de novo.
 
