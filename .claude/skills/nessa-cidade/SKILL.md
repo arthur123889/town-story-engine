@@ -59,6 +59,9 @@ Visual: sol baixo ou tochas, sombra forte, texturas, câmera rente ao chão, mui
 
 ## 3. Roteiro
 
+**Duração: todo vídeo tem pelo menos 1 minuto** (mire em 62 a 70 segundos, uns 210 a 235 palavras). É pedido do dono da
+skill e vale mais que qualquer outra duração citada aqui. Confira a duração real da narração antes de montar as cenas.
+
 - Comece com **"Nessa cidade,"** + regra + consequência, em até 14 palavras.
 - Frases de 4 a 12 palavras. Cada frase vira uma ou duas imagens.
 - Português falado: "pra", "tá", "a gente". Nada de tradução literal do inglês.
