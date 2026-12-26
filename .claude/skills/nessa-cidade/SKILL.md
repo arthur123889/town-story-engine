@@ -141,6 +141,20 @@ computador dele, fora do GitHub. Se o arquivo não existir, peça a ele.
   `bounce/tools/story_render.py` (número menor = mais alta).
 - Ao entregar, lembre que música de outra pessoa pode ter direitos autorais.
 
+## 6c. Sons do usuário
+
+Sons que o usuário mandou, guardados só no computador dele (se não existirem, peça de novo; nunca envie ao GitHub):
+
+- **Efeitos**, em `bounce/clips/_sons/efeitos/`: `whoosh_nitido`, `whoosh_classico`, `swoosh_classico` (algo passa rápido),
+  `sino_reverso`, `sino_transicao` (mudança de lugar ou de época), `alerta` (susto repentino), `magia` (algo se
+  transforma), `dun_dun_dun` (revelação), `rufar_tambor` (suspense antes de um resultado), `huss` e `thug_life` (piada).
+- **Músicas**, em `bounce/clips/_musicas/`: `suave`, `triste_1`, `triste_2`, `feeling_blue`, `echo_sax`, `tiktok_1`,
+  `tiktok_2`, `tiktok_3`, `lovibe_coracao_partido`, `runaway_instrumental`. As duas últimas são de artistas
+  conhecidos: avise do risco de direitos autorais antes de usar.
+
+Use **só quando melhora a cena**: de 5 a 8 efeitos por minuto, nunca dois juntos, sempre abaixo da voz. Escreva a lista em
+`efeitos.json` na pasta do vídeo e misture com `scripts/efeitos.py`. Diga ao usuário quais usou e onde.
+
 ## 7. Entrega
 
 - Entregue `bounce/clips/<nome>/out.mp4`.
